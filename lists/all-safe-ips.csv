@@ -8316,10 +8316,7 @@ IP,Name,Sources
 85.208.103.0/24,Canonical,https://radb.net
 85.211.128.16/28,ChatGPT User,https://openai.com/chatgpt-user.json
 85.211.128.32/28,ChatGPT User,https://openai.com/chatgpt-user.json
-85.217.140.0/29,Modat Scanner,https://scanner.modat.io/ipv4.txt
-85.217.140.8/30,Modat Scanner,https://scanner.modat.io/ipv4.txt
-85.217.140.12/31,Modat Scanner,https://scanner.modat.io/ipv4.txt
-85.217.140.15/32,Modat Scanner,https://scanner.modat.io/ipv4.txt
+85.217.140.0/28,Modat Scanner,https://scanner.modat.io/ipv4.txt
 85.217.140.16/30,Modat Scanner,https://scanner.modat.io/ipv4.txt
 85.217.140.20/32,Modat Scanner,https://scanner.modat.io/ipv4.txt
 85.217.140.22/31,Modat Scanner,https://scanner.modat.io/ipv4.txt
