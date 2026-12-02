@@ -265,7 +265,6 @@ IP,Name,Sources
 13.246.114.251,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 15.157.158.165,PingdomBot,https://my.pingdom.com/probes/ipv4
 15.157.248.148,PingdomBot,https://my.pingdom.com/probes/ipv4
-15.161.14.98,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 15.235.27.0,AhrefsBot,https://api.ahrefs.com/v3/public/crawler-ips
 15.235.27.1,AhrefsBot,https://api.ahrefs.com/v3/public/crawler-ips
 15.235.27.2,AhrefsBot,https://api.ahrefs.com/v3/public/crawler-ips
@@ -8517,6 +8516,7 @@ IP,Name,Sources
 98.70.219.37/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 100.20.172.113/32,Paddle,https://sandbox-api.paddle.com/ips
 101.35.20.84,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
+101.35.45.63,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 101.43.186.7,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 101.247.0.0/17,Baidu,https://radb.net
 102.67.138.155,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
