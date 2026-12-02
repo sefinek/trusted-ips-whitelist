@@ -7636,6 +7636,7 @@ IP,Name,Sources
 57.165.205.172/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 57.167.88.38/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 63.178.84.147,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
+63.187.145.61,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 64.4.240.0/21,PayPal,https://www.paypal.com/us/cshelp/article/what-are-the-internet-protocol-ip-addresses-for-paypal-server-endpoints-ts1056
 64.4.248.0/22,PayPal,https://www.paypal.com/us/cshelp/article/what-are-the-internet-protocol-ip-addresses-for-paypal-server-endpoints-ts1056
 64.74.133.224/27,Palo Alto Networks,https://radb.net
@@ -8518,6 +8519,7 @@ IP,Name,Sources
 98.70.219.37/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 100.20.172.113/32,Paddle,https://sandbox-api.paddle.com/ips
 101.35.20.84,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
+101.35.45.63,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 101.43.186.7,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 101.247.0.0/17,Baidu,https://radb.net
 102.67.138.155,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
