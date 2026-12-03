@@ -116,6 +116,7 @@ IP,Name,Sources
 13.90.178.139/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 13.208.89.86,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 13.246.114.251,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
+15.135.19.33,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 15.161.14.98,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 15.235.27.0,AhrefsBot,https://api.ahrefs.com/v3/public/crawler-ips
 15.235.27.1,AhrefsBot,https://api.ahrefs.com/v3/public/crawler-ips
@@ -910,6 +911,7 @@ IP,Name,Sources
 17.241.193.160/27,Applebot,https://search.developer.apple.com/applebot.json
 17.241.200.160/27,Applebot,https://search.developer.apple.com/applebot.json
 17.241.208.160/27,Applebot,https://search.developer.apple.com/applebot.json
+18.134.59.107,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 20.3.1.178/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.3.60.212/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.8.252.26/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
