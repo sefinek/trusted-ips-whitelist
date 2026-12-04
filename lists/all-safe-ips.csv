@@ -2109,8 +2109,10 @@ IP,Name,Sources
 42.199.0.0/16,Baidu,https://radb.net
 42.199.240.0/22,Baidu,https://stat.ripe.net
 43.140.209.4,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
+43.143.124.33,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 43.200.31.191,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 43.204.105.75,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
+43.210.49.103,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 43.213.181.51,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 43.225.198.122,PingdomBot,https://my.pingdom.com/probes/ipv4
 43.229.84.12,PingdomBot,https://my.pingdom.com/probes/ipv4
@@ -2192,6 +2194,7 @@ IP,Name,Sources
 49.13.134.145,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
 49.13.164.148,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
 49.13.167.123,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
+49.235.51.111,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 50.16.153.186,PingdomBot,https://my.pingdom.com/probes/ipv4
 51.8.31.28/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 51.8.71.117/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
@@ -8552,7 +8555,6 @@ IP,Name,Sources
 103.60.15.165,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 103.60.15.166,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 103.60.15.167,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
-103.60.15.168,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 103.60.15.169,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 103.60.15.170,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 103.60.15.171,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
