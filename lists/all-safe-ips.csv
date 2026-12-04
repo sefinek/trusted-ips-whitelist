@@ -2112,7 +2112,6 @@ IP,Name,Sources
 43.143.124.33,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 43.200.31.191,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 43.204.105.75,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
-43.210.49.103,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 43.213.181.51,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 43.225.198.122,PingdomBot,https://my.pingdom.com/probes/ipv4
 43.229.84.12,PingdomBot,https://my.pingdom.com/probes/ipv4
@@ -7625,7 +7624,7 @@ IP,Name,Sources
 57.145.16.0/23,FacebookBot,https://stat.ripe.net
 57.145.18.0/23,FacebookBot,https://radb.net
 57.145.20.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
-57.145.22.0/23,FacebookBot,https://radb.net
+57.145.22.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
 57.145.24.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
 57.145.26.0/23,FacebookBot,https://radb.net
 57.145.28.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
@@ -8999,7 +8998,6 @@ IP,Name,Sources
 135.171.251.169/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 135.220.73.208/28,ChatGPT User,https://openai.com/chatgpt-user.json
 135.220.73.240/28,ChatGPT User,https://openai.com/chatgpt-user.json
-135.222.99.32/28,ChatGPT User,https://openai.com/chatgpt-user.json
 135.233.63.237/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 135.233.181.16/28,ChatGPT User,https://openai.com/chatgpt-user.json
 135.234.64.0/24,OpenAI SearchBot,https://openai.com/searchbot.json
@@ -17760,7 +17758,7 @@ IP,Name,Sources
 2a03:2880:f388::/48,FacebookBot,https://stat.ripe.net
 2a03:2880:f389::/48,FacebookBot,https://radb.net
 2a03:2880:f38a::/48,FacebookBot,https://radb.net|https://stat.ripe.net
-2a03:2880:f38b::/48,FacebookBot,https://radb.net
+2a03:2880:f38b::/48,FacebookBot,https://radb.net|https://stat.ripe.net
 2a03:2880:f38c::/48,FacebookBot,https://radb.net|https://stat.ripe.net
 2a03:2880:f38d::/48,FacebookBot,https://radb.net
 2a03:2880:f38e::/48,FacebookBot,https://radb.net|https://stat.ripe.net
