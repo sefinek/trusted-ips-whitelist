@@ -1037,7 +1037,6 @@ IP,Name,Sources
 15.235.98.254,AhrefsBot,https://api.ahrefs.com/v3/public/crawler-ips
 15.235.98.255,AhrefsBot,https://api.ahrefs.com/v3/public/crawler-ips
 16.26.200.71,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
-16.192.63.209,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 17.166.20.0/24,Applebot,https://search.developer.apple.com/applebot.json
 17.166.21.0/24,Applebot,https://search.developer.apple.com/applebot.json
 17.166.22.0/24,Applebot,https://search.developer.apple.com/applebot.json
@@ -1576,6 +1575,7 @@ IP,Name,Sources
 34.101.6.224/27,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
 34.101.50.144/28,GoogleBot,https://developers.google.com/static/crawling/ipranges/common-crawlers.json
 34.101.194.174,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
+34.106.208.213,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 34.116.16.0/27,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
 34.116.16.32/27,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
 34.116.16.64/27,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
@@ -7577,8 +7577,8 @@ IP,Name,Sources
 57.144.176.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
 57.144.178.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
 57.144.180.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
-57.144.182.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
-57.144.184.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
+57.144.182.0/23,FacebookBot,https://radb.net
+57.144.184.0/23,FacebookBot,https://radb.net
 57.144.186.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
 57.144.188.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
 57.144.190.0/23,FacebookBot,https://radb.net
@@ -7600,7 +7600,7 @@ IP,Name,Sources
 57.144.222.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
 57.144.224.0/23,FacebookBot,https://radb.net
 57.144.226.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
-57.144.228.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
+57.144.228.0/23,FacebookBot,https://radb.net
 57.144.230.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
 57.144.232.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
 57.144.234.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
@@ -8555,7 +8555,6 @@ IP,Name,Sources
 103.60.15.165,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 103.60.15.166,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 103.60.15.167,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
-103.60.15.168,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 103.60.15.169,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 103.60.15.170,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 103.60.15.171,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
@@ -10970,8 +10969,8 @@ IP,Name,Sources
 163.70.128.0/17,FacebookBot,https://radb.net|https://stat.ripe.net
 163.70.128.0/24,FacebookBot,https://radb.net
 163.70.129.0/24,FacebookBot,https://radb.net
-163.70.130.0/24,FacebookBot,https://radb.net|https://stat.ripe.net
-163.70.131.0/24,FacebookBot,https://radb.net|https://stat.ripe.net
+163.70.130.0/24,FacebookBot,https://radb.net
+163.70.131.0/24,FacebookBot,https://radb.net
 163.70.132.0/24,FacebookBot,https://radb.net
 163.70.133.0/24,FacebookBot,https://radb.net
 163.70.134.0/24,FacebookBot,https://radb.net
