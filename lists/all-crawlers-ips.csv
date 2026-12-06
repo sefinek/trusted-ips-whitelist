@@ -2526,6 +2526,7 @@ IP,Name,Sources
 51.89.129.253,AhrefsBot,https://api.ahrefs.com/v3/public/crawler-ips
 51.89.129.254,AhrefsBot,https://api.ahrefs.com/v3/public/crawler-ips
 51.89.129.255,AhrefsBot,https://api.ahrefs.com/v3/public/crawler-ips
+51.96.13.200,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 51.104.144.31/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 51.104.146.225/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 51.104.146.235/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
