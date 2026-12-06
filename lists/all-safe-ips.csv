@@ -1038,6 +1038,7 @@ IP,Name,Sources
 15.235.98.255,AhrefsBot,https://api.ahrefs.com/v3/public/crawler-ips
 16.26.200.71,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 16.55.15.35,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
+16.192.63.209,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 17.166.20.0/24,Applebot,https://search.developer.apple.com/applebot.json
 17.166.21.0/24,Applebot,https://search.developer.apple.com/applebot.json
 17.166.22.0/24,Applebot,https://search.developer.apple.com/applebot.json
@@ -1191,7 +1192,6 @@ IP,Name,Sources
 20.73.132.240/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.73.202.147/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.74.197.0/28,BingBot,https://www.bing.com/toolbox/bingbot.json
-20.74.211.96,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 20.75.144.152/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.75.254.61/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.77.146.108/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
@@ -3015,7 +3015,6 @@ IP,Name,Sources
 51.89.129.253,AhrefsBot,https://api.ahrefs.com/v3/public/crawler-ips
 51.89.129.254,AhrefsBot,https://api.ahrefs.com/v3/public/crawler-ips
 51.89.129.255,AhrefsBot,https://api.ahrefs.com/v3/public/crawler-ips
-51.96.13.200,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 51.104.144.31/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 51.104.146.225/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 51.104.146.235/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
