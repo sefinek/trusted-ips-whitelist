@@ -1037,6 +1037,7 @@ IP,Name,Sources
 15.235.98.254,AhrefsBot,https://api.ahrefs.com/v3/public/crawler-ips
 15.235.98.255,AhrefsBot,https://api.ahrefs.com/v3/public/crawler-ips
 16.26.200.71,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
+16.55.15.35,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 16.192.63.209,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 17.166.20.0/24,Applebot,https://search.developer.apple.com/applebot.json
 17.166.21.0/24,Applebot,https://search.developer.apple.com/applebot.json
@@ -3015,6 +3016,7 @@ IP,Name,Sources
 51.89.129.253,AhrefsBot,https://api.ahrefs.com/v3/public/crawler-ips
 51.89.129.254,AhrefsBot,https://api.ahrefs.com/v3/public/crawler-ips
 51.89.129.255,AhrefsBot,https://api.ahrefs.com/v3/public/crawler-ips
+51.96.13.200,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 51.104.144.31/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 51.104.146.225/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 51.104.146.235/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
@@ -7632,6 +7634,7 @@ IP,Name,Sources
 57.145.28.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
 57.145.30.0/23,FacebookBot,https://radb.net
 57.145.32.0/23,FacebookBot,https://radb.net
+57.145.34.0/23,FacebookBot,https://radb.net
 57.151.44.140/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 57.152.17.237/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 57.152.62.107/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
@@ -8921,7 +8924,6 @@ IP,Name,Sources
 122.248.54.0/23,Baidu,https://radb.net
 122.248.56.0/23,Baidu,https://radb.net
 122.248.58.0/23,Baidu,https://radb.net
-124.220.222.251,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 128.1.35.170,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 128.1.52.179,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 128.85.198.32/28,ChatGPT User,https://openai.com/chatgpt-user.json
@@ -17768,6 +17770,7 @@ IP,Name,Sources
 2a03:2880:f38e::/48,FacebookBot,https://radb.net|https://stat.ripe.net
 2a03:2880:f38f::/48,FacebookBot,https://radb.net
 2a03:2880:f390::/48,FacebookBot,https://radb.net
+2a03:2880:f391::/48,FacebookBot,https://radb.net
 2a03:2880:f800::/48,FacebookBot,https://radb.net|https://stat.ripe.net
 2a03:2880:f801::/48,FacebookBot,https://radb.net
 2a03:2880:f802::/48,FacebookBot,https://radb.net|https://stat.ripe.net
