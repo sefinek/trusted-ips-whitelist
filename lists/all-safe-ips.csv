@@ -8204,6 +8204,7 @@ IP,Name,Sources
 74.224.217.64/28,ChatGPT User,https://openai.com/chatgpt-user.json
 74.226.253.160/28,ChatGPT User,https://openai.com/chatgpt-user.json
 74.242.194.48/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
+74.243.255.151,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 74.248.37.160/28,ChatGPT User,https://openai.com/chatgpt-user.json
 75.101.131.114,PingdomBot,https://my.pingdom.com/probes/ipv4
 75.125.64.0/18,Palo Alto Networks,https://radb.net
