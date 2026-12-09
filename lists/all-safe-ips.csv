@@ -1038,7 +1038,6 @@ IP,Name,Sources
 15.235.98.255,AhrefsBot,https://api.ahrefs.com/v3/public/crawler-ips
 16.26.200.71,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 16.55.15.35,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
-16.192.63.209,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 17.166.20.0/24,Applebot,https://search.developer.apple.com/applebot.json
 17.166.21.0/24,Applebot,https://search.developer.apple.com/applebot.json
 17.166.22.0/24,Applebot,https://search.developer.apple.com/applebot.json
@@ -10783,6 +10782,7 @@ IP,Name,Sources
 152.233.93.49,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 152.233.93.50,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 153.72.96.0/19,Palo Alto Networks,https://radb.net
+153.72.119.0/24,Palo Alto Networks,https://stat.ripe.net
 153.72.192.0/19,Palo Alto Networks,https://radb.net
 153.72.209.0/24,Palo Alto Networks,https://stat.ripe.net
 153.72.240.0/20,Palo Alto Networks,https://radb.net
@@ -10831,6 +10831,7 @@ IP,Name,Sources
 156.146.56.169,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 156.146.56.170,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 156.146.56.171,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
+156.151.197.0/24,Palo Alto Networks,https://stat.ripe.net
 156.240.112.0/21,Baidu,https://radb.net|https://stat.ripe.net
 156.240.118.0/24,Baidu,https://radb.net|https://stat.ripe.net
 156.240.119.0/24,Baidu,https://radb.net|https://stat.ripe.net

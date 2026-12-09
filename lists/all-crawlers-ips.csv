@@ -889,7 +889,6 @@ IP,Name,Sources
 15.235.98.255,AhrefsBot,https://api.ahrefs.com/v3/public/crawler-ips
 16.26.200.71,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 16.55.15.35,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
-16.192.63.209,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 17.166.20.0/24,Applebot,https://search.developer.apple.com/applebot.json
 17.166.21.0/24,Applebot,https://search.developer.apple.com/applebot.json
 17.166.22.0/24,Applebot,https://search.developer.apple.com/applebot.json
