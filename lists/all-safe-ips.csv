@@ -1509,6 +1509,7 @@ IP,Name,Sources
 34.88.194.0/28,GoogleBot,https://developers.google.com/static/crawling/ipranges/common-crawlers.json
 34.89.10.80/28,GoogleBot,https://developers.google.com/static/crawling/ipranges/common-crawlers.json
 34.89.198.80/28,GoogleBot,https://developers.google.com/static/crawling/ipranges/common-crawlers.json
+34.91.238.70,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 34.92.96.4,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 34.94.159.140,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 34.96.162.48/28,GoogleBot,https://developers.google.com/static/crawling/ipranges/common-crawlers.json
@@ -10781,6 +10782,7 @@ IP,Name,Sources
 152.233.92.155,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 152.233.93.49,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 152.233.93.50,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
+153.61.208.192/27,ClaudeBot,https://claude.com/crawling/bots.json
 153.72.96.0/19,Palo Alto Networks,https://radb.net
 153.72.119.0/24,Palo Alto Networks,https://stat.ripe.net
 153.72.192.0/19,Palo Alto Networks,https://radb.net
