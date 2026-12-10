@@ -397,6 +397,7 @@ IP,Name,Sources
 137.135.191.176/28,ChatGPT User,https://openai.com/chatgpt-user.json
 138.91.46.96/28,ChatGPT User,https://openai.com/chatgpt-user.json
 145.132.136.96/28,ChatGPT User,https://openai.com/chatgpt-user.json
+153.61.208.192/27,ClaudeBot,https://claude.com/crawling/bots.json
 158.158.5.32/28,ChatGPT User,https://openai.com/chatgpt-user.json
 158.158.7.32/28,ChatGPT User,https://openai.com/chatgpt-user.json
 158.158.103.32/28,ChatGPT User,https://openai.com/chatgpt-user.json
