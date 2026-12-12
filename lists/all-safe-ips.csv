@@ -1507,6 +1507,7 @@ IP,Name,Sources
 34.88.194.0/28,GoogleBot,https://developers.google.com/static/crawling/ipranges/common-crawlers.json
 34.89.10.80/28,GoogleBot,https://developers.google.com/static/crawling/ipranges/common-crawlers.json
 34.89.198.80/28,GoogleBot,https://developers.google.com/static/crawling/ipranges/common-crawlers.json
+34.91.238.70,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 34.92.96.4,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 34.94.159.140,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 34.96.162.48/28,GoogleBot,https://developers.google.com/static/crawling/ipranges/common-crawlers.json
@@ -7627,7 +7628,7 @@ IP,Name,Sources
 57.145.20.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
 57.145.22.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
 57.145.24.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
-57.145.26.0/23,FacebookBot,https://radb.net
+57.145.26.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
 57.145.28.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
 57.145.30.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
 57.145.32.0/23,FacebookBot,https://radb.net
@@ -17767,7 +17768,7 @@ IP,Name,Sources
 2a03:2880:f38a::/48,FacebookBot,https://radb.net|https://stat.ripe.net
 2a03:2880:f38b::/48,FacebookBot,https://radb.net|https://stat.ripe.net
 2a03:2880:f38c::/48,FacebookBot,https://radb.net|https://stat.ripe.net
-2a03:2880:f38d::/48,FacebookBot,https://radb.net
+2a03:2880:f38d::/48,FacebookBot,https://radb.net|https://stat.ripe.net
 2a03:2880:f38e::/48,FacebookBot,https://radb.net|https://stat.ripe.net
 2a03:2880:f38f::/48,FacebookBot,https://radb.net|https://stat.ripe.net
 2a03:2880:f390::/48,FacebookBot,https://radb.net
