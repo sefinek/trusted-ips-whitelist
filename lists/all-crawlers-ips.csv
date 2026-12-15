@@ -1174,6 +1174,7 @@ IP,Name,Sources
 34.88.194.0/28,GoogleBot,https://developers.google.com/static/crawling/ipranges/common-crawlers.json
 34.89.10.80/28,GoogleBot,https://developers.google.com/static/crawling/ipranges/common-crawlers.json
 34.89.198.80/28,GoogleBot,https://developers.google.com/static/crawling/ipranges/common-crawlers.json
+34.91.238.70,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 34.92.96.4,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 34.94.159.140,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 34.96.162.48/28,GoogleBot,https://developers.google.com/static/crawling/ipranges/common-crawlers.json
@@ -1722,6 +1723,7 @@ IP,Name,Sources
 48.217.129.210/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 48.217.212.89/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 48.223.209.110/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
+49.235.51.111,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 51.8.31.28/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 51.8.71.117/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 51.8.253.152/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
@@ -7031,6 +7033,8 @@ IP,Name,Sources
 57.145.34.0/23,FacebookBot,https://radb.net
 57.145.36.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
 57.145.38.0/23,FacebookBot,https://radb.net
+57.145.40.0/23,FacebookBot,https://radb.net
+57.145.42.0/23,FacebookBot,https://radb.net
 57.151.44.140/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 57.152.17.237/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 57.152.62.107/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
@@ -14149,6 +14153,8 @@ IP,Name,Sources
 2a03:2880:f391::/48,FacebookBot,https://radb.net
 2a03:2880:f392::/48,FacebookBot,https://radb.net|https://stat.ripe.net
 2a03:2880:f393::/48,FacebookBot,https://radb.net
+2a03:2880:f394::/48,FacebookBot,https://radb.net
+2a03:2880:f395::/48,FacebookBot,https://radb.net
 2a03:2880:f800::/48,FacebookBot,https://radb.net|https://stat.ripe.net
 2a03:2880:f801::/48,FacebookBot,https://radb.net
 2a03:2880:f802::/48,FacebookBot,https://radb.net|https://stat.ripe.net
