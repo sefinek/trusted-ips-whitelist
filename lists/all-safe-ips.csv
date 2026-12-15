@@ -1191,7 +1191,6 @@ IP,Name,Sources
 20.73.132.240/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.73.202.147/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.74.197.0/28,BingBot,https://www.bing.com/toolbox/bingbot.json
-20.74.211.96,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 20.75.144.152/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.75.254.61/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.77.146.108/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
@@ -2109,7 +2108,6 @@ IP,Name,Sources
 42.199.0.0/16,Baidu,https://radb.net
 42.199.240.0/22,Baidu,https://stat.ripe.net
 43.140.209.4,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
-43.143.124.33,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 43.200.31.191,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 43.204.105.75,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 43.210.49.103,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
