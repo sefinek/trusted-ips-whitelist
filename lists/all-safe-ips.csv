@@ -66,8 +66,10 @@ IP,Name,Sources
 4.177.16.196/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 4.182.10.198/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 4.182.131.108/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
+4.184.61.192/28,ChatGPT User,https://openai.com/chatgpt-user.json
 4.189.118.208/28,ChatGPT User,https://openai.com/chatgpt-user.json
 4.189.119.48/28,ChatGPT User,https://openai.com/chatgpt-user.json
+4.193.45.192/28,ChatGPT User,https://openai.com/chatgpt-user.json
 4.195.133.120/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 4.197.22.112/28,ChatGPT User,https://openai.com/chatgpt-user.json
 4.197.64.0/28,ChatGPT User,https://openai.com/chatgpt-user.json
@@ -75,12 +77,19 @@ IP,Name,Sources
 4.197.64.48/28,ChatGPT User,https://openai.com/chatgpt-user.json
 4.197.64.64/28,ChatGPT User,https://openai.com/chatgpt-user.json
 4.197.115.112/28,ChatGPT User,https://openai.com/chatgpt-user.json
+4.201.52.48/28,ChatGPT User,https://openai.com/chatgpt-user.json
+4.201.58.144/28,ChatGPT User,https://openai.com/chatgpt-user.json
+4.201.67.32/28,ChatGPT User,https://openai.com/chatgpt-user.json
+4.201.102.32/28,ChatGPT User,https://openai.com/chatgpt-user.json
+4.201.102.48/28,ChatGPT User,https://openai.com/chatgpt-user.json
+4.201.102.96/28,ChatGPT User,https://openai.com/chatgpt-user.json
 4.201.125.59/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 4.201.141.71/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 4.201.197.203/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 4.201.206.133/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 4.201.220.8/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 4.201.232.64/28,ChatGPT User,https://openai.com/chatgpt-user.json
+4.205.27.128/28,ChatGPT User,https://openai.com/chatgpt-user.json
 4.205.128.176/28,ChatGPT User,https://openai.com/chatgpt-user.json
 4.207.220.92/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 4.209.224.56/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
@@ -91,6 +100,8 @@ IP,Name,Sources
 4.226.226.32/28,ChatGPT User,https://openai.com/chatgpt-user.json
 4.227.36.0/25,GPTBot|OpenAI SearchBot,https://openai.com/gptbot.json|https://openai.com/searchbot.json
 4.228.76.163/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
+4.228.101.112/28,ChatGPT User,https://openai.com/chatgpt-user.json
+4.232.94.208/28,ChatGPT User,https://openai.com/chatgpt-user.json
 4.237.155.54/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 4.237.244.80/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 4.242.119.13/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
@@ -201,6 +212,8 @@ IP,Name,Sources
 9.160.34.144/28,ChatGPT User,https://openai.com/chatgpt-user.json
 9.160.36.16/28,ChatGPT User,https://openai.com/chatgpt-user.json
 9.160.96.16/28,ChatGPT User,https://openai.com/chatgpt-user.json
+9.160.107.48/28,ChatGPT User,https://openai.com/chatgpt-user.json
+9.160.107.112/28,ChatGPT User,https://openai.com/chatgpt-user.json
 9.160.128.16/28,ChatGPT User,https://openai.com/chatgpt-user.json
 9.160.128.64/28,ChatGPT User,https://openai.com/chatgpt-user.json
 9.160.163.128/28,ChatGPT User,https://openai.com/chatgpt-user.json
@@ -211,6 +224,10 @@ IP,Name,Sources
 9.205.30.128/28,ChatGPT User,https://openai.com/chatgpt-user.json
 9.205.30.144/28,ChatGPT User,https://openai.com/chatgpt-user.json
 9.205.30.176/28,ChatGPT User,https://openai.com/chatgpt-user.json
+9.205.93.224/28,ChatGPT User,https://openai.com/chatgpt-user.json
+9.205.93.240/28,ChatGPT User,https://openai.com/chatgpt-user.json
+9.205.94.0/28,ChatGPT User,https://openai.com/chatgpt-user.json
+9.205.94.144/28,ChatGPT User,https://openai.com/chatgpt-user.json
 9.205.128.32/28,ChatGPT User,https://openai.com/chatgpt-user.json
 9.205.128.48/28,ChatGPT User,https://openai.com/chatgpt-user.json
 9.223.181.208/28,ChatGPT User,https://openai.com/chatgpt-user.json
@@ -232,6 +249,7 @@ IP,Name,Sources
 13.71.172.224/28,BingBot,https://www.bing.com/toolbox/bingbot.json
 13.76.32.208/28,ChatGPT User,https://openai.com/chatgpt-user.json
 13.76.116.80/28,ChatGPT User,https://openai.com/chatgpt-user.json
+13.78.76.112/28,ChatGPT User,https://openai.com/chatgpt-user.json
 13.83.167.128/28,ChatGPT User,https://openai.com/chatgpt-user.json
 13.83.237.176/28,ChatGPT User,https://openai.com/chatgpt-user.json
 13.86.35.212/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
@@ -244,8 +262,11 @@ IP,Name,Sources
 13.238.73.96,PingdomBot,https://my.pingdom.com/probes/ipv4
 13.238.127.47,PingdomBot,https://my.pingdom.com/probes/ipv4
 13.246.114.251,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
+15.135.19.33,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 15.157.158.165,PingdomBot,https://my.pingdom.com/probes/ipv4
 15.157.248.148,PingdomBot,https://my.pingdom.com/probes/ipv4
+15.161.14.98,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
+15.232.16.239,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 15.235.27.0,AhrefsBot,https://api.ahrefs.com/v3/public/crawler-ips
 15.235.27.1,AhrefsBot,https://api.ahrefs.com/v3/public/crawler-ips
 15.235.27.2,AhrefsBot,https://api.ahrefs.com/v3/public/crawler-ips
@@ -1015,6 +1036,8 @@ IP,Name,Sources
 15.235.98.254,AhrefsBot,https://api.ahrefs.com/v3/public/crawler-ips
 15.235.98.255,AhrefsBot,https://api.ahrefs.com/v3/public/crawler-ips
 16.26.200.71,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
+16.55.15.35,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
+16.192.63.209,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 17.166.20.0/24,Applebot,https://search.developer.apple.com/applebot.json
 17.166.21.0/24,Applebot,https://search.developer.apple.com/applebot.json
 17.166.22.0/24,Applebot,https://search.developer.apple.com/applebot.json
@@ -1058,6 +1081,7 @@ IP,Name,Sources
 18.97.43.87/32,Perplexity User,https://www.perplexity.ai/perplexity-user.json
 18.116.205.62,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
 18.133.153.87,PingdomBot,https://my.pingdom.com/probes/ipv4
+18.134.59.107,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 18.159.29.185,PingdomBot,https://my.pingdom.com/probes/ipv4
 18.169.231.220,PingdomBot,https://my.pingdom.com/probes/ipv4
 18.176.175.170,PingdomBot,https://my.pingdom.com/probes/ipv4
@@ -1079,13 +1103,18 @@ IP,Name,Sources
 20.14.99.96/28,OpenAI SearchBot,https://openai.com/searchbot.json
 20.15.133.160/27,BingBot,https://www.bing.com/toolbox/bingbot.json
 20.15.142.178/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
+20.15.237.208/28,ChatGPT User,https://openai.com/chatgpt-user.json
+20.17.108.192/28,ChatGPT User,https://openai.com/chatgpt-user.json
 20.23.88.231/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
+20.24.18.144/28,ChatGPT User,https://openai.com/chatgpt-user.json
+20.24.189.176/28,ChatGPT User,https://openai.com/chatgpt-user.json
 20.25.151.224/28,OpenAI SearchBot,https://openai.com/searchbot.json
 20.29.149.44/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.29.154.56/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.36.108.32/28,BingBot,https://www.bing.com/toolbox/bingbot.json
 20.40.133.240/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.40.147.172/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
+20.41.226.160/28,ChatGPT User,https://openai.com/chatgpt-user.json
 20.42.10.176/28,OpenAI SearchBot,https://openai.com/searchbot.json
 20.43.120.16/28,BingBot,https://www.bing.com/toolbox/bingbot.json
 20.43.150.85/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
@@ -1113,6 +1142,7 @@ IP,Name,Sources
 20.50.50.146/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.50.50.163/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.50.168.91/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
+20.52.118.0/28,ChatGPT User,https://openai.com/chatgpt-user.json
 20.53.78.106/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.53.78.123/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.53.78.138/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
@@ -1123,16 +1153,21 @@ IP,Name,Sources
 20.53.134.160/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.54.224.39/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.55.229.144/28,ChatGPT User,https://openai.com/chatgpt-user.json
+20.56.38.160/28,ChatGPT User,https://openai.com/chatgpt-user.json
 20.56.197.58/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.56.197.63/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.57.199.192/28,ChatGPT User,https://openai.com/chatgpt-user.json
 20.59.0.65/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
+20.59.229.32/28,ChatGPT User,https://openai.com/chatgpt-user.json
 20.61.34.40/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.61.142.192/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.62.224.44/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.63.180.96/28,ChatGPT User,https://openai.com/chatgpt-user.json
 20.63.221.64/28,ChatGPT User,https://openai.com/chatgpt-user.json
 20.64.185.45/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
+20.65.156.80/28,ChatGPT User,https://openai.com/chatgpt-user.json
+20.65.170.144/28,ChatGPT User,https://openai.com/chatgpt-user.json
+20.68.151.224/28,ChatGPT User,https://openai.com/chatgpt-user.json
 20.69.74.250/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.69.129.205/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.69.131.45/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
@@ -1142,6 +1177,7 @@ IP,Name,Sources
 20.69.146.171/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.69.147.21/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.69.171.204/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
+20.70.48.32/28,ChatGPT User,https://openai.com/chatgpt-user.json
 20.71.12.143/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.71.69.210/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.72.197.110/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
@@ -1159,11 +1195,15 @@ IP,Name,Sources
 20.75.144.152/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.75.254.61/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.77.146.108/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
+20.78.100.240/28,ChatGPT User,https://openai.com/chatgpt-user.json
 20.78.130.48/28,ChatGPT User,https://openai.com/chatgpt-user.json
+20.78.132.48/28,ChatGPT User,https://openai.com/chatgpt-user.json
+20.78.197.96/28,ChatGPT User,https://openai.com/chatgpt-user.json
 20.79.107.240/28,BingBot,https://www.bing.com/toolbox/bingbot.json
 20.79.226.26/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.79.238.198/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.79.239.66/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
+20.80.77.144/28,ChatGPT User,https://openai.com/chatgpt-user.json
 20.80.114.203/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.80.120.41/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.80.129.80/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
@@ -1171,6 +1211,7 @@ IP,Name,Sources
 20.80.156.88/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.81.115.13/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.82.24.207/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
+20.83.39.160/28,ChatGPT User,https://openai.com/chatgpt-user.json
 20.83.243.176/28,ChatGPT User,https://openai.com/chatgpt-user.json
 20.84.138.61/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.84.219.45/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
@@ -1179,6 +1220,7 @@ IP,Name,Sources
 20.85.167.56/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.85.187.146/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.88.168.65/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
+20.89.220.64/28,ChatGPT User,https://openai.com/chatgpt-user.json
 20.93.28.24/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.93.49.96/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.98.18.80/28,ChatGPT User,https://openai.com/chatgpt-user.json
@@ -1199,6 +1241,10 @@ IP,Name,Sources
 20.113.225.112/28,ChatGPT User,https://openai.com/chatgpt-user.json
 20.115.181.187/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.118.11.251/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
+20.118.254.192/28,ChatGPT User,https://openai.com/chatgpt-user.json
+20.118.254.208/28,ChatGPT User,https://openai.com/chatgpt-user.json
+20.118.254.224/28,ChatGPT User,https://openai.com/chatgpt-user.json
+20.118.254.240/28,ChatGPT User,https://openai.com/chatgpt-user.json
 20.119.127.146/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.121.75.32/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.125.66.80/28,GPTBot,https://openai.com/gptbot.json
@@ -1206,6 +1252,7 @@ IP,Name,Sources
 20.125.144.144/28,ChatGPT User,https://openai.com/chatgpt-user.json
 20.125.163.80/28,BingBot,https://www.bing.com/toolbox/bingbot.json
 20.161.75.208/28,ChatGPT User,https://openai.com/chatgpt-user.json
+20.165.109.32/28,ChatGPT User,https://openai.com/chatgpt-user.json
 20.166.171.150/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.168.7.192/28,ChatGPT User,https://openai.com/chatgpt-user.json
 20.168.18.32/28,OpenAI SearchBot,https://openai.com/searchbot.json
@@ -1221,6 +1268,7 @@ IP,Name,Sources
 20.169.78.192/28,ChatGPT User,https://openai.com/chatgpt-user.json
 20.169.86.224/28,ChatGPT User,https://openai.com/chatgpt-user.json
 20.169.86.240/28,ChatGPT User,https://openai.com/chatgpt-user.json
+20.169.118.16/28,ChatGPT User,https://openai.com/chatgpt-user.json
 20.170.75.54/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.170.184.16/28,ChatGPT User,https://openai.com/chatgpt-user.json
 20.170.184.32/28,ChatGPT User,https://openai.com/chatgpt-user.json
@@ -1235,28 +1283,38 @@ IP,Name,Sources
 20.175.232.228/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.185.79.15/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.185.79.47/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
+20.189.206.112/28,ChatGPT User,https://openai.com/chatgpt-user.json
 20.190.21.172/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.191.44.16/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.191.44.22/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.191.44.119/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.191.44.234/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.191.45.212/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
+20.192.5.176/28,ChatGPT User,https://openai.com/chatgpt-user.json
 20.193.12.126/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.193.24.10/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.193.24.251/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.193.25.197/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.193.27.215/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.193.45.113/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
+20.194.1.0/28,ChatGPT User,https://openai.com/chatgpt-user.json
 20.195.58.189/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.195.108.47/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
+20.195.206.224/28,ChatGPT User,https://openai.com/chatgpt-user.json
+20.196.92.176/28,ChatGPT User,https://openai.com/chatgpt-user.json
+20.196.213.160/28,ChatGPT User,https://openai.com/chatgpt-user.json
 20.197.209.11/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.197.209.27/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
+20.197.251.144/28,ChatGPT User,https://openai.com/chatgpt-user.json
 20.198.132.126/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.198.152.208/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.199.211.160/28,ChatGPT User,https://openai.com/chatgpt-user.json
 20.199.242.0/28,ChatGPT User,https://openai.com/chatgpt-user.json
+20.199.243.192/28,ChatGPT User,https://openai.com/chatgpt-user.json
 20.200.212.240/28,ChatGPT User,https://openai.com/chatgpt-user.json
 20.201.15.208/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
+20.203.190.208/28,ChatGPT User,https://openai.com/chatgpt-user.json
+20.204.112.64/28,ChatGPT User,https://openai.com/chatgpt-user.json
 20.204.228.200/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.204.240.172/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.204.241.148/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
@@ -1266,6 +1324,7 @@ IP,Name,Sources
 20.204.246.81/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.204.246.254/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.206.101.192/28,ChatGPT User,https://openai.com/chatgpt-user.json
+20.206.103.80/28,ChatGPT User,https://openai.com/chatgpt-user.json
 20.207.72.11/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.207.72.21/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.207.72.110/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
@@ -1274,6 +1333,7 @@ IP,Name,Sources
 20.207.99.197/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.207.107.181/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.207.117.66/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
+20.208.196.80/28,ChatGPT User,https://openai.com/chatgpt-user.json
 20.210.211.192/28,ChatGPT User,https://openai.com/chatgpt-user.json
 20.212.62.208/28,ChatGPT User,https://openai.com/chatgpt-user.json
 20.212.90.107/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
@@ -1285,6 +1345,13 @@ IP,Name,Sources
 20.216.56.115,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 20.216.200.223/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.218.30.240/28,ChatGPT User,https://openai.com/chatgpt-user.json
+20.218.31.128/28,ChatGPT User,https://openai.com/chatgpt-user.json
+20.218.47.192/28,ChatGPT User,https://openai.com/chatgpt-user.json
+20.218.47.208/28,ChatGPT User,https://openai.com/chatgpt-user.json
+20.218.47.224/28,ChatGPT User,https://openai.com/chatgpt-user.json
+20.218.47.240/28,ChatGPT User,https://openai.com/chatgpt-user.json
+20.219.29.208/28,ChatGPT User,https://openai.com/chatgpt-user.json
+20.219.30.112/28,ChatGPT User,https://openai.com/chatgpt-user.json
 20.219.43.246/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.219.45.67/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.219.45.190/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
@@ -1292,8 +1359,12 @@ IP,Name,Sources
 20.219.161.192/28,ChatGPT User,https://openai.com/chatgpt-user.json
 20.219.184.96/28,ChatGPT User,https://openai.com/chatgpt-user.json
 20.221.10.115/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
+20.221.78.80/28,ChatGPT User,https://openai.com/chatgpt-user.json
 20.221.84.185/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
+20.222.28.96/28,ChatGPT User,https://openai.com/chatgpt-user.json
 20.222.36.192/28,ChatGPT User,https://openai.com/chatgpt-user.json
+20.222.59.224/28,ChatGPT User,https://openai.com/chatgpt-user.json
+20.226.108.176/28,ChatGPT User,https://openai.com/chatgpt-user.json
 20.226.133.105/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.227.140.32/28,ChatGPT User,https://openai.com/chatgpt-user.json
 20.228.106.176/28,ChatGPT User,https://openai.com/chatgpt-user.json
@@ -1303,6 +1374,7 @@ IP,Name,Sources
 20.233.19.247,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 20.233.37.119,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 20.235.87.224/28,ChatGPT User,https://openai.com/chatgpt-user.json
+20.235.167.48/28,ChatGPT User,https://openai.com/chatgpt-user.json
 20.236.40.93/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.236.195.196/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.236.198.192/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
@@ -1413,8 +1485,7 @@ IP,Name,Sources
 31.13.94.0/24,FacebookBot,https://radb.net
 31.13.95.0/24,FacebookBot,https://radb.net
 31.13.96.0/19,FacebookBot,https://radb.net|https://stat.ripe.net
-31.14.32.4/32,Modat Scanner,https://scanner.modat.io/ipv4.txt
-31.14.32.6/31,Modat Scanner,https://scanner.modat.io/ipv4.txt
+31.14.32.4/30,Modat Scanner,https://scanner.modat.io/ipv4.txt
 31.14.32.8/32,Modat Scanner,https://scanner.modat.io/ipv4.txt
 34.21.9.50,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 34.22.85.0/27,GoogleBot,https://developers.google.com/static/crawling/ipranges/common-crawlers.json
@@ -1435,7 +1506,6 @@ IP,Name,Sources
 34.88.194.0/28,GoogleBot,https://developers.google.com/static/crawling/ipranges/common-crawlers.json
 34.89.10.80/28,GoogleBot,https://developers.google.com/static/crawling/ipranges/common-crawlers.json
 34.89.198.80/28,GoogleBot,https://developers.google.com/static/crawling/ipranges/common-crawlers.json
-34.91.238.70,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 34.92.96.4,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 34.94.159.140,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 34.96.162.48/28,GoogleBot,https://developers.google.com/static/crawling/ipranges/common-crawlers.json
@@ -1979,8 +2049,10 @@ IP,Name,Sources
 40.64.106.11/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 40.64.106.152/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 40.65.78.86/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
+40.67.164.144/28,ChatGPT User,https://openai.com/chatgpt-user.json
 40.67.175.0/25,OpenAI SearchBot,https://openai.com/searchbot.json
 40.74.200.208/28,ChatGPT User,https://openai.com/chatgpt-user.json
+40.74.202.80/28,ChatGPT User,https://openai.com/chatgpt-user.json
 40.76.162.17/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 40.76.162.191/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 40.76.162.208/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
@@ -2020,15 +2092,25 @@ IP,Name,Sources
 40.119.232.218/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 40.119.232.251/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 40.121.121.54/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
+40.124.155.160/28,ChatGPT User,https://openai.com/chatgpt-user.json
 40.124.161.0/28,ChatGPT User,https://openai.com/chatgpt-user.json
+40.124.164.32/28,ChatGPT User,https://openai.com/chatgpt-user.json
+40.124.218.208/28,ChatGPT User,https://openai.com/chatgpt-user.json
+40.124.218.224/28,ChatGPT User,https://openai.com/chatgpt-user.json
+40.124.227.208/28,ChatGPT User,https://openai.com/chatgpt-user.json
+40.124.234.176/28,ChatGPT User,https://openai.com/chatgpt-user.json
+40.124.249.160/28,ChatGPT User,https://openai.com/chatgpt-user.json
+40.124.249.176/28,ChatGPT User,https://openai.com/chatgpt-user.json
 40.127.154.196/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 40.172.23.87,PingdomBot,https://my.pingdom.com/probes/ipv4
 41.242.2.18,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 42.199.0.0/16,Baidu,https://radb.net
 42.199.240.0/22,Baidu,https://stat.ripe.net
-43.143.170.251,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
+43.140.209.4,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 43.200.31.191,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 43.204.105.75,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
+43.210.49.103,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
+43.213.181.51,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 43.225.198.122,PingdomBot,https://my.pingdom.com/probes/ipv4
 43.229.84.12,PingdomBot,https://my.pingdom.com/probes/ipv4
 44.194.39.17,PingdomBot,https://my.pingdom.com/probes/ipv4
@@ -2092,6 +2174,9 @@ IP,Name,Sources
 48.202.171.124/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 48.204.32.87/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 48.206.18.152/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
+48.210.238.0/28,ChatGPT User,https://openai.com/chatgpt-user.json
+48.215.128.176/28,ChatGPT User,https://openai.com/chatgpt-user.json
+48.215.128.192/28,ChatGPT User,https://openai.com/chatgpt-user.json
 48.217.23.236/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 48.217.129.210/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 48.217.212.89/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
@@ -2106,8 +2191,7 @@ IP,Name,Sources
 49.13.134.145,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
 49.13.164.148,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
 49.13.167.123,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
-49.232.0.124,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
-49.235.77.140,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
+49.235.51.111,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 50.16.153.186,PingdomBot,https://my.pingdom.com/probes/ipv4
 51.8.31.28/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 51.8.71.117/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
@@ -2120,6 +2204,10 @@ IP,Name,Sources
 51.57.0.96/28,ChatGPT User,https://openai.com/chatgpt-user.json
 51.57.158.96/28,ChatGPT User,https://openai.com/chatgpt-user.json
 51.57.158.112/28,ChatGPT User,https://openai.com/chatgpt-user.json
+51.57.158.128/28,ChatGPT User,https://openai.com/chatgpt-user.json
+51.57.158.144/28,ChatGPT User,https://openai.com/chatgpt-user.json
+51.57.163.16/28,ChatGPT User,https://openai.com/chatgpt-user.json
+51.57.163.32/28,ChatGPT User,https://openai.com/chatgpt-user.json
 51.59.24.64/28,ChatGPT User,https://openai.com/chatgpt-user.json
 51.59.24.80/28,ChatGPT User,https://openai.com/chatgpt-user.json
 51.59.48.80/28,ChatGPT User,https://openai.com/chatgpt-user.json
@@ -2923,6 +3011,7 @@ IP,Name,Sources
 51.89.129.253,AhrefsBot,https://api.ahrefs.com/v3/public/crawler-ips
 51.89.129.254,AhrefsBot,https://api.ahrefs.com/v3/public/crawler-ips
 51.89.129.255,AhrefsBot,https://api.ahrefs.com/v3/public/crawler-ips
+51.96.13.200,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 51.104.144.31/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 51.104.146.225/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 51.104.146.235/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
@@ -2952,6 +3041,7 @@ IP,Name,Sources
 51.104.180.53/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 51.105.67.0/28,BingBot,https://www.bing.com/toolbox/bingbot.json
 51.107.40.209/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
+51.107.73.176/28,ChatGPT User,https://openai.com/chatgpt-user.json
 51.112.113.198,PingdomBot,https://my.pingdom.com/probes/ipv4
 51.112.129.195,PingdomBot,https://my.pingdom.com/probes/ipv4
 51.116.2.80/28,ChatGPT User,https://openai.com/chatgpt-user.json
@@ -2961,6 +3051,7 @@ IP,Name,Sources
 51.138.90.161/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 51.138.90.206/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 51.138.90.233/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
+51.142.84.16/28,ChatGPT User,https://openai.com/chatgpt-user.json
 51.143.114.45/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 51.145.185.16/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 51.161.37.0,AhrefsBot,https://api.ahrefs.com/v3/public/crawler-ips
@@ -4851,6 +4942,9 @@ IP,Name,Sources
 52.87.72.16,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
 52.89.43.70,PingdomBot,https://my.pingdom.com/probes/ipv4
 52.130.224.112/28,BingBot,https://www.bing.com/toolbox/bingbot.json
+52.141.1.0/28,ChatGPT User,https://openai.com/chatgpt-user.json
+52.141.1.208/28,ChatGPT User,https://openai.com/chatgpt-user.json
+52.141.20.16/28,ChatGPT User,https://openai.com/chatgpt-user.json
 52.142.24.149/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 52.142.26.175/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 52.143.95.162/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
@@ -4866,6 +4960,8 @@ IP,Name,Sources
 52.146.59.154/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 52.146.59.156/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 52.146.63.80/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
+52.147.52.144/28,ChatGPT User,https://openai.com/chatgpt-user.json
+52.148.4.16/28,ChatGPT User,https://openai.com/chatgpt-user.json
 52.148.129.32/28,ChatGPT User,https://openai.com/chatgpt-user.json
 52.148.161.87/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 52.148.165.38/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
@@ -4918,6 +5014,8 @@ IP,Name,Sources
 52.173.221.208/28,ChatGPT User,https://openai.com/chatgpt-user.json
 52.173.234.16/28,ChatGPT User,https://openai.com/chatgpt-user.json
 52.173.234.80/28,ChatGPT User,https://openai.com/chatgpt-user.json
+52.173.235.0/28,ChatGPT User,https://openai.com/chatgpt-user.json
+52.176.139.64/28,ChatGPT User,https://openai.com/chatgpt-user.json
 52.183.217.240/28,ChatGPT User,https://openai.com/chatgpt-user.json
 52.185.93.208/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 52.186.37.211/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
@@ -4936,10 +5034,12 @@ IP,Name,Sources
 52.197.31.124,PingdomBot,https://my.pingdom.com/probes/ipv4
 52.197.224.235,PingdomBot,https://my.pingdom.com/probes/ipv4
 52.198.25.184,PingdomBot,https://my.pingdom.com/probes/ipv4
+52.200.109.167,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 52.201.3.199,PingdomBot,https://my.pingdom.com/probes/ipv4
 52.209.34.226,PingdomBot,https://my.pingdom.com/probes/ipv4
 52.209.186.226,PingdomBot,https://my.pingdom.com/probes/ipv4
 52.210.232.124,PingdomBot,https://my.pingdom.com/probes/ipv4
+52.220.74.123,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 52.224.16.221/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 52.224.16.229/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 52.224.19.152/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
@@ -4977,7 +5077,9 @@ IP,Name,Sources
 52.242.132.224/28,ChatGPT User,https://openai.com/chatgpt-user.json
 52.242.132.240/28,ChatGPT User,https://openai.com/chatgpt-user.json
 52.242.224.168/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
+52.248.46.224/28,ChatGPT User,https://openai.com/chatgpt-user.json
 52.250.46.221/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
+52.253.140.64/28,ChatGPT User,https://openai.com/chatgpt-user.json
 52.255.109.80/28,ChatGPT User,https://openai.com/chatgpt-user.json
 52.255.109.96/28,ChatGPT User,https://openai.com/chatgpt-user.json
 52.255.109.144/28,ChatGPT User,https://openai.com/chatgpt-user.json
@@ -7342,6 +7444,7 @@ IP,Name,Sources
 54.234.237.108/32,Paddle,https://sandbox-api.paddle.com/ips
 54.245.1.154,Square,https://github.com/sefinek/trusted-ips-whitelist/blob/main/custom/square.txt
 54.249.170.27,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
+56.126.11.6,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 57.128.232.77,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 57.128.232.80,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 57.141.0.0/24,FacebookBot,https://radb.net|https://stat.ripe.net
@@ -7378,6 +7481,8 @@ IP,Name,Sources
 57.141.31.0/24,FacebookBot,https://radb.net
 57.141.32.0/24,FacebookBot,https://radb.net
 57.141.33.0/24,FacebookBot,https://radb.net
+57.141.34.0/24,FacebookBot,https://radb.net
+57.141.35.0/24,FacebookBot,https://radb.net
 57.144.0.0/14,FacebookBot,https://radb.net|https://stat.ripe.net
 57.144.0.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
 57.144.2.0/23,FacebookBot,https://radb.net
@@ -7396,7 +7501,7 @@ IP,Name,Sources
 57.144.28.0/23,FacebookBot,https://radb.net
 57.144.30.0/23,FacebookBot,https://radb.net
 57.144.32.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
-57.144.34.0/23,FacebookBot,https://radb.net
+57.144.34.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
 57.144.36.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
 57.144.38.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
 57.144.40.0/23,FacebookBot,https://radb.net
@@ -7436,7 +7541,7 @@ IP,Name,Sources
 57.144.108.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
 57.144.110.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
 57.144.112.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
-57.144.114.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
+57.144.114.0/23,FacebookBot,https://radb.net
 57.144.116.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
 57.144.118.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
 57.144.120.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
@@ -7448,7 +7553,7 @@ IP,Name,Sources
 57.144.132.0/23,FacebookBot,https://radb.net
 57.144.134.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
 57.144.136.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
-57.144.138.0/23,FacebookBot,https://radb.net
+57.144.138.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
 57.144.140.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
 57.144.142.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
 57.144.144.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
@@ -7470,8 +7575,8 @@ IP,Name,Sources
 57.144.176.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
 57.144.178.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
 57.144.180.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
-57.144.182.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
-57.144.184.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
+57.144.182.0/23,FacebookBot,https://radb.net
+57.144.184.0/23,FacebookBot,https://radb.net
 57.144.186.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
 57.144.188.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
 57.144.190.0/23,FacebookBot,https://radb.net
@@ -7493,7 +7598,7 @@ IP,Name,Sources
 57.144.222.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
 57.144.224.0/23,FacebookBot,https://radb.net
 57.144.226.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
-57.144.228.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
+57.144.228.0/23,FacebookBot,https://radb.net
 57.144.230.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
 57.144.232.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
 57.144.234.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
@@ -7512,28 +7617,38 @@ IP,Name,Sources
 57.145.4.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
 57.145.6.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
 57.145.8.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
-57.145.10.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
+57.145.10.0/23,FacebookBot,https://radb.net
 57.145.12.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
 57.145.14.0/23,FacebookBot,https://radb.net
 57.145.16.0/23,FacebookBot,https://stat.ripe.net
-57.145.18.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
+57.145.18.0/23,FacebookBot,https://radb.net
 57.145.20.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
-57.145.22.0/23,FacebookBot,https://radb.net
+57.145.22.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
 57.145.24.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
-57.145.26.0/23,FacebookBot,https://radb.net
+57.145.26.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
 57.145.28.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
-57.145.30.0/23,FacebookBot,https://radb.net
+57.145.30.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
+57.145.32.0/23,FacebookBot,https://radb.net
+57.145.34.0/23,FacebookBot,https://radb.net
+57.145.36.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
+57.145.38.0/23,FacebookBot,https://radb.net
+57.145.40.0/23,FacebookBot,https://radb.net
+57.145.42.0/23,FacebookBot,https://radb.net
 57.151.44.140/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 57.152.17.237/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 57.152.62.107/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 57.152.72.128/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
+57.153.213.64/28,ChatGPT User,https://openai.com/chatgpt-user.json
 57.154.174.112/28,ChatGPT User,https://openai.com/chatgpt-user.json
 57.154.175.0/28,ChatGPT User,https://openai.com/chatgpt-user.json
 57.154.187.32/28,ChatGPT User,https://openai.com/chatgpt-user.json
 57.155.18.44/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 57.165.205.172/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 57.167.88.38/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
+57.183.70.119,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
+62.234.18.213,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 63.178.84.147,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
+63.187.145.61,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 64.4.240.0/21,PayPal,https://www.paypal.com/us/cshelp/article/what-are-the-internet-protocol-ip-addresses-for-paypal-server-endpoints-ts1056
 64.4.248.0/22,PayPal,https://www.paypal.com/us/cshelp/article/what-are-the-internet-protocol-ip-addresses-for-paypal-server-endpoints-ts1056
 64.74.133.224/27,Palo Alto Networks,https://radb.net
@@ -7571,6 +7686,7 @@ IP,Name,Sources
 64.237.49.203,PingdomBot,https://my.pingdom.com/probes/ipv4
 64.237.55.3,PingdomBot,https://my.pingdom.com/probes/ipv4
 64.255.24.0/24,Censys,https://radb.net
+65.20.82.179,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 65.20.89.175,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 65.21.109.209,Pulsetic,https://api.pulsetic.com/ip-ranges.txt
 65.21.249.207,Pulsetic,https://api.pulsetic.com/ip-ranges.txt
@@ -7884,6 +8000,8 @@ IP,Name,Sources
 68.154.28.96/28,ChatGPT User,https://openai.com/chatgpt-user.json
 68.219.152.220/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 68.220.57.64/28,ChatGPT User,https://openai.com/chatgpt-user.json
+68.221.77.176/28,ChatGPT User,https://openai.com/chatgpt-user.json
+68.221.180.96/28,ChatGPT User,https://openai.com/chatgpt-user.json
 69.63.176.0/20,FacebookBot,https://radb.net|https://stat.ripe.net
 69.63.176.0/21,FacebookBot,https://radb.net|https://stat.ripe.net
 69.63.184.0/21,FacebookBot,https://radb.net|https://stat.ripe.net
@@ -7931,6 +8049,11 @@ IP,Name,Sources
 74.7.36.64/28,ChatGPT User,https://openai.com/chatgpt-user.json
 74.7.36.80/28,ChatGPT User,https://openai.com/chatgpt-user.json
 74.7.36.96/28,ChatGPT User,https://openai.com/chatgpt-user.json
+74.7.36.128/28,ChatGPT User,https://openai.com/chatgpt-user.json
+74.7.36.144/28,ChatGPT User,https://openai.com/chatgpt-user.json
+74.7.36.224/28,ChatGPT User,https://openai.com/chatgpt-user.json
+74.7.104.240/28,ChatGPT User,https://openai.com/chatgpt-user.json
+74.7.108.96/28,ChatGPT User,https://openai.com/chatgpt-user.json
 74.7.175.128/25,GPTBot|OpenAI SearchBot,https://openai.com/gptbot.json|https://openai.com/searchbot.json
 74.7.227.0/25,GPTBot,https://openai.com/gptbot.json
 74.7.227.128/25,GPTBot,https://openai.com/gptbot.json
@@ -8065,6 +8188,12 @@ IP,Name,Sources
 74.125.219.160/27,Google Special Crawlers,https://developers.google.com/static/crawling/ipranges/special-crawlers.json
 74.125.219.192/27,Google Special Crawlers,https://developers.google.com/static/crawling/ipranges/special-crawlers.json
 74.125.219.224/27,Google Special Crawlers,https://developers.google.com/static/crawling/ipranges/special-crawlers.json
+74.152.51.224/28,ChatGPT User,https://openai.com/chatgpt-user.json
+74.152.65.144/28,ChatGPT User,https://openai.com/chatgpt-user.json
+74.152.67.176/28,ChatGPT User,https://openai.com/chatgpt-user.json
+74.159.8.16/28,ChatGPT User,https://openai.com/chatgpt-user.json
+74.159.51.96/28,ChatGPT User,https://openai.com/chatgpt-user.json
+74.159.127.128/28,ChatGPT User,https://openai.com/chatgpt-user.json
 74.161.200.96/28,ChatGPT User,https://openai.com/chatgpt-user.json
 74.163.169.106/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 74.163.208.206/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
@@ -8115,9 +8244,6 @@ IP,Name,Sources
 79.127.134.231,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 79.127.134.234,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 79.127.134.235,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
-79.127.165.46,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
-79.127.165.47,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
-79.127.165.48,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 79.127.165.49,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 79.127.165.50,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 79.127.165.51,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
@@ -8155,7 +8281,6 @@ IP,Name,Sources
 80.82.77.33,Shodan,https://github.com/sefinek/trusted-ips-whitelist/blob/main/custom/shodan.txt
 80.82.77.139,Shodan,https://github.com/sefinek/trusted-ips-whitelist/blob/main/custom/shodan.txt
 81.26.31.0/24,NASK PL,https://radb.net
-81.70.160.28,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 82.103.136.16,PingdomBot,https://my.pingdom.com/probes/ipv4
 82.103.139.165,PingdomBot,https://my.pingdom.com/probes/ipv4
 82.103.145.126,PingdomBot,https://my.pingdom.com/probes/ipv4
@@ -8401,9 +8526,6 @@ IP,Name,Sources
 95.179.223.208,Pulsetic,https://api.pulsetic.com/ip-ranges.txt
 98.70.219.37/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 100.20.172.113/32,Paddle,https://sandbox-api.paddle.com/ips
-101.35.20.84,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
-101.35.45.63,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
-101.43.186.7,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 101.247.0.0/17,Baidu,https://radb.net
 102.67.138.155,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 102.132.96.0/20,FacebookBot,https://radb.net|https://stat.ripe.net
@@ -8474,6 +8596,7 @@ IP,Name,Sources
 104.43.55.117/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 104.43.55.166/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 104.43.55.167/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
+104.44.128.240/28,ChatGPT User,https://openai.com/chatgpt-user.json
 104.131.0.69,Shodan,https://github.com/sefinek/trusted-ips-whitelist/blob/main/custom/shodan.txt
 104.166.144.107,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 104.193.88.0/22,Baidu,https://radb.net
@@ -8485,6 +8608,7 @@ IP,Name,Sources
 104.208.184.192/28,ChatGPT User,https://openai.com/chatgpt-user.json
 104.210.139.192/28,ChatGPT User,https://openai.com/chatgpt-user.json
 104.210.139.224/28,ChatGPT User,https://openai.com/chatgpt-user.json
+104.210.140.16/28,ChatGPT User,https://openai.com/chatgpt-user.json
 104.210.140.128/28,OpenAI SearchBot,https://openai.com/searchbot.json
 104.236.35.128,Shodan,https://github.com/sefinek/trusted-ips-whitelist/blob/main/custom/shodan.txt
 104.236.198.48,Shodan,https://github.com/sefinek/trusted-ips-whitelist/blob/main/custom/shodan.txt
@@ -8700,7 +8824,7 @@ IP,Name,Sources
 109.248.43.236,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 109.248.43.240,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 109.248.43.241,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
-110.40.178.118,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
+110.40.192.107,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 114.110.64.0/23,Baidu,https://radb.net
 114.110.66.0/23,Baidu,https://radb.net
 114.110.68.0/23,Baidu,https://radb.net
@@ -8784,6 +8908,10 @@ IP,Name,Sources
 120.49.196.0/22,Baidu,https://stat.ripe.net
 120.49.200.0/21,Baidu,https://radb.net
 120.49.208.0/21,Baidu,https://radb.net
+120.49.248.0/21,Baidu,https://stat.ripe.net
+120.49.248.0/22,Baidu,https://stat.ripe.net
+120.49.252.0/22,Baidu,https://stat.ripe.net
+120.53.235.213,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 121.127.46.10,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 121.127.46.11,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 122.248.48.0/20,Baidu,https://radb.net
@@ -8793,7 +8921,7 @@ IP,Name,Sources
 122.248.54.0/23,Baidu,https://radb.net
 122.248.56.0/23,Baidu,https://radb.net
 122.248.58.0/23,Baidu,https://radb.net
-124.223.66.221,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
+124.220.222.251,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 128.1.35.170,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 128.1.52.179,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 128.85.198.32/28,ChatGPT User,https://openai.com/chatgpt-user.json
@@ -8863,15 +8991,18 @@ IP,Name,Sources
 134.138.57.176/28,ChatGPT User,https://openai.com/chatgpt-user.json
 134.138.58.32/28,ChatGPT User,https://openai.com/chatgpt-user.json
 134.149.233.80/28,ChatGPT User,https://openai.com/chatgpt-user.json
+134.195.197.135,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 134.199.240.137,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
 134.209.95.237,Shodan,https://github.com/sefinek/trusted-ips-whitelist/blob/main/custom/shodan.txt
 135.13.64.240/28,ChatGPT User,https://openai.com/chatgpt-user.json
+135.116.84.112/28,ChatGPT User,https://openai.com/chatgpt-user.json
 135.116.136.160/28,ChatGPT User,https://openai.com/chatgpt-user.json
+135.119.98.112/28,ChatGPT User,https://openai.com/chatgpt-user.json
 135.171.251.169/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 135.220.73.208/28,ChatGPT User,https://openai.com/chatgpt-user.json
 135.220.73.240/28,ChatGPT User,https://openai.com/chatgpt-user.json
-135.222.99.32/28,ChatGPT User,https://openai.com/chatgpt-user.json
 135.233.63.237/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
+135.233.181.16/28,ChatGPT User,https://openai.com/chatgpt-user.json
 135.234.64.0/24,OpenAI SearchBot,https://openai.com/searchbot.json
 135.234.221.112/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 135.235.183.95/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
@@ -8882,6 +9013,12 @@ IP,Name,Sources
 136.124.136.0/27,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
 136.124.136.32/27,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
 136.124.136.64/27,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
+136.124.138.0/27,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
+136.124.138.32/27,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
+136.124.138.64/27,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
+136.124.138.96/27,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
+136.124.138.128/27,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
+136.124.138.160/27,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
 136.124.142.0/27,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
 136.124.142.32/27,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
 136.124.142.64/27,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
@@ -8889,8 +9026,6 @@ IP,Name,Sources
 136.124.142.128/27,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
 136.124.143.0/27,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
 136.124.143.32/27,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
-136.124.144.0/27,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
-136.124.144.32/27,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
 136.124.144.64/27,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
 136.243.2.236,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 136.243.16.49,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
@@ -10633,7 +10768,19 @@ IP,Name,Sources
 152.233.50.1,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 152.233.50.2,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 152.233.60.225,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
+152.233.92.148,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
+152.233.92.149,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
+152.233.92.150,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
+152.233.92.151,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
+152.233.92.152,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
+152.233.92.153,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
+152.233.92.154,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
+152.233.92.155,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
+152.233.93.49,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
+152.233.93.50,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
+153.61.208.192/27,ClaudeBot,https://claude.com/crawling/bots.json
 153.72.96.0/19,Palo Alto Networks,https://radb.net
+153.72.119.0/24,Palo Alto Networks,https://stat.ripe.net
 153.72.192.0/19,Palo Alto Networks,https://radb.net
 153.72.209.0/24,Palo Alto Networks,https://stat.ripe.net
 153.72.240.0/20,Palo Alto Networks,https://radb.net
@@ -10682,6 +10829,7 @@ IP,Name,Sources
 156.146.56.169,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 156.146.56.170,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 156.146.56.171,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
+156.151.197.0/24,Palo Alto Networks,https://stat.ripe.net
 156.240.112.0/21,Baidu,https://radb.net|https://stat.ripe.net
 156.240.118.0/24,Baidu,https://radb.net|https://stat.ripe.net
 156.240.119.0/24,Baidu,https://radb.net|https://stat.ripe.net
@@ -10718,7 +10866,7 @@ IP,Name,Sources
 157.240.19.0/24,FacebookBot,https://radb.net
 157.240.20.0/24,FacebookBot,https://radb.net
 157.240.21.0/24,FacebookBot,https://radb.net
-157.240.22.0/24,FacebookBot,https://radb.net|https://stat.ripe.net
+157.240.22.0/24,FacebookBot,https://radb.net
 157.240.23.0/24,FacebookBot,https://radb.net
 157.240.24.0/24,FacebookBot,https://radb.net|https://stat.ripe.net
 157.240.25.0/24,FacebookBot,https://radb.net|https://stat.ripe.net
@@ -10798,8 +10946,9 @@ IP,Name,Sources
 157.240.253.0/24,FacebookBot,https://radb.net
 157.240.254.0/24,FacebookBot,https://radb.net|https://stat.ripe.net
 157.245.164.170,Shodan,https://github.com/sefinek/trusted-ips-whitelist/blob/main/custom/shodan.txt
-158.51.123.205,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 158.158.5.32/28,ChatGPT User,https://openai.com/chatgpt-user.json
+158.158.7.32/28,ChatGPT User,https://openai.com/chatgpt-user.json
+158.158.103.32/28,ChatGPT User,https://openai.com/chatgpt-user.json
 158.175.95.9,PingdomBot,https://my.pingdom.com/probes/ipv4
 159.69.57.80,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 159.69.68.171,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
@@ -10810,7 +10959,6 @@ IP,Name,Sources
 159.234.96.0/19,Palo Alto Networks,https://radb.net
 161.35.247.201,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
 162.55.135.11,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
-162.55.165.86,BetterStack,https://uptime.betterstack.com/ips.txt
 162.142.125.0/24,Censys,https://radb.net|https://stat.ripe.net
 162.158.0.0/15,Cloudflare,https://www.cloudflare.com/ips-v4
 162.159.244.38,Shodan,https://github.com/sefinek/trusted-ips-whitelist/blob/main/custom/shodan.txt
@@ -10828,8 +10976,8 @@ IP,Name,Sources
 163.70.128.0/17,FacebookBot,https://radb.net|https://stat.ripe.net
 163.70.128.0/24,FacebookBot,https://radb.net
 163.70.129.0/24,FacebookBot,https://radb.net
-163.70.130.0/24,FacebookBot,https://radb.net|https://stat.ripe.net
-163.70.131.0/24,FacebookBot,https://radb.net|https://stat.ripe.net
+163.70.130.0/24,FacebookBot,https://radb.net
+163.70.131.0/24,FacebookBot,https://radb.net
 163.70.132.0/24,FacebookBot,https://radb.net
 163.70.133.0/24,FacebookBot,https://radb.net
 163.70.134.0/24,FacebookBot,https://radb.net
@@ -11495,6 +11643,9 @@ IP,Name,Sources
 172.64.0.0/13,Cloudflare,https://www.cloudflare.com/ips-v4
 172.104.157.4,BetterStack,https://uptime.betterstack.com/ips.txt
 172.105.162.156,BetterStack,https://uptime.betterstack.com/ips.txt
+172.132.67.96/28,ChatGPT User,https://openai.com/chatgpt-user.json
+172.134.248.0/28,ChatGPT User,https://openai.com/chatgpt-user.json
+172.134.248.16/28,ChatGPT User,https://openai.com/chatgpt-user.json
 172.162.248.64/28,ChatGPT User,https://openai.com/chatgpt-user.json
 172.168.12.93/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 172.168.43.43/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
@@ -11552,23 +11703,33 @@ IP,Name,Sources
 172.193.245.229/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 172.194.141.49/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 172.197.160.192/28,ChatGPT User,https://openai.com/chatgpt-user.json
+172.197.163.32/28,ChatGPT User,https://openai.com/chatgpt-user.json
+172.197.202.176/28,ChatGPT User,https://openai.com/chatgpt-user.json
 172.197.203.16/28,ChatGPT User,https://openai.com/chatgpt-user.json
+172.198.52.224/28,ChatGPT User,https://openai.com/chatgpt-user.json
+172.198.52.240/28,ChatGPT User,https://openai.com/chatgpt-user.json
 172.198.58.176/28,ChatGPT User,https://openai.com/chatgpt-user.json
 172.198.78.192/28,ChatGPT User,https://openai.com/chatgpt-user.json
 172.198.79.112/28,ChatGPT User,https://openai.com/chatgpt-user.json
 172.198.161.128/28,ChatGPT User,https://openai.com/chatgpt-user.json
 172.199.55.212/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 172.199.137.80/28,ChatGPT User,https://openai.com/chatgpt-user.json
+172.202.52.96/28,ChatGPT User,https://openai.com/chatgpt-user.json
 172.203.190.80/28,OpenAI SearchBot,https://openai.com/searchbot.json
 172.203.190.112/28,OpenAI SearchBot,https://openai.com/searchbot.json
 172.203.190.128/28,OpenAI SearchBot,https://openai.com/searchbot.json
+172.204.18.48/28,ChatGPT User,https://openai.com/chatgpt-user.json
 172.204.28.224/28,ChatGPT User,https://openai.com/chatgpt-user.json
+172.204.29.176/28,ChatGPT User,https://openai.com/chatgpt-user.json
+172.204.29.192/28,ChatGPT User,https://openai.com/chatgpt-user.json
 172.204.96.80/28,ChatGPT User,https://openai.com/chatgpt-user.json
 172.205.189.192/28,ChatGPT User,https://openai.com/chatgpt-user.json
 172.206.38.240/28,ChatGPT User,https://openai.com/chatgpt-user.json
 172.207.1.32/28,ChatGPT User,https://openai.com/chatgpt-user.json
 172.210.111.68/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 172.212.172.160/28,ChatGPT User,https://openai.com/chatgpt-user.json
+172.212.231.96/28,ChatGPT User,https://openai.com/chatgpt-user.json
+172.212.231.112/28,ChatGPT User,https://openai.com/chatgpt-user.json
 172.215.215.32/28,ChatGPT User,https://openai.com/chatgpt-user.json
 172.232.161.24,BetterStack,https://uptime.betterstack.com/ips.txt
 172.232.176.119,BetterStack,https://uptime.betterstack.com/ips.txt
@@ -11652,7 +11813,6 @@ IP,Name,Sources
 178.63.62.125,Pulsetic,https://api.pulsetic.com/ip-ranges.txt
 178.128.32.203,Shodan,https://github.com/sefinek/trusted-ips-whitelist/blob/main/custom/shodan.txt
 178.154.128.0/18,YandexBot,https://yandex.com/ips
-178.156.154.250,BetterStack,https://uptime.betterstack.com/ips.txt
 178.156.181.172,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
 178.156.184.20,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
 178.156.185.127,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
@@ -12926,6 +13086,7 @@ IP,Name,Sources
 195.187.254.0/24,NASK PL,https://radb.net
 195.187.255.0/24,NASK PL,https://radb.net
 195.201.11.156,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
+195.201.81.217,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 195.201.109.59,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 195.206.229.69,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 195.238.127.98,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
@@ -15348,17 +15509,14 @@ IP,Name,Sources
 209.126.110.38,Shodan,https://github.com/sefinek/trusted-ips-whitelist/blob/main/custom/shodan.txt
 209.141.34.11,Shodan,https://github.com/sefinek/trusted-ips-whitelist/blob/main/custom/shodan.txt
 209.151.156.194,Kagi,https://github.com/sefinek/trusted-ips-whitelist/blob/main/custom/kagi.txt
-212.73.148.1/32,Modat Scanner,https://scanner.modat.io/ipv4.txt
-212.73.148.2/31,Modat Scanner,https://scanner.modat.io/ipv4.txt
-212.73.148.4/30,Modat Scanner,https://scanner.modat.io/ipv4.txt
-212.73.148.8/29,Modat Scanner,https://scanner.modat.io/ipv4.txt
+212.73.148.0/28,Modat Scanner,https://scanner.modat.io/ipv4.txt
 212.73.148.16/29,Modat Scanner,https://scanner.modat.io/ipv4.txt
 212.73.148.24/30,Modat Scanner,https://scanner.modat.io/ipv4.txt
 212.73.148.28/32,Modat Scanner,https://scanner.modat.io/ipv4.txt
 212.73.148.30/31,Modat Scanner,https://scanner.modat.io/ipv4.txt
 212.73.148.32/28,Modat Scanner,https://scanner.modat.io/ipv4.txt
 212.73.148.48/30,Modat Scanner,https://scanner.modat.io/ipv4.txt
-212.73.148.52/31,Modat Scanner,https://scanner.modat.io/ipv4.txt
+212.73.148.52/32,Modat Scanner,https://scanner.modat.io/ipv4.txt
 212.102.40.113,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 212.102.40.114,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 212.102.40.120,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
@@ -16148,6 +16306,17 @@ IP,Name,Sources
 2400:52e0:1e00::1080:1,Bunny CDN,https://api.bunny.net/system/edgeserverlist/ipv6
 2400:52e0:1e00::1081:1,Bunny CDN,https://api.bunny.net/system/edgeserverlist/ipv6
 2400:52e0:1e00::1082:1,Bunny CDN,https://api.bunny.net/system/edgeserverlist/ipv6
+2400:52e0:1e00::1540:1,Bunny CDN,https://api.bunny.net/system/edgeserverlist/ipv6
+2400:52e0:1e00::1541:1,Bunny CDN,https://api.bunny.net/system/edgeserverlist/ipv6
+2400:52e0:1e00::1542:1,Bunny CDN,https://api.bunny.net/system/edgeserverlist/ipv6
+2400:52e0:1e00::1543:1,Bunny CDN,https://api.bunny.net/system/edgeserverlist/ipv6
+2400:52e0:1e00::1544:1,Bunny CDN,https://api.bunny.net/system/edgeserverlist/ipv6
+2400:52e0:1e00::1545:1,Bunny CDN,https://api.bunny.net/system/edgeserverlist/ipv6
+2400:52e0:1e00::1546:1,Bunny CDN,https://api.bunny.net/system/edgeserverlist/ipv6
+2400:52e0:1e00::1547:1,Bunny CDN,https://api.bunny.net/system/edgeserverlist/ipv6
+2400:52e0:1e00::1548:1,Bunny CDN,https://api.bunny.net/system/edgeserverlist/ipv6
+2400:52e0:1e00::1549:1,Bunny CDN,https://api.bunny.net/system/edgeserverlist/ipv6
+2400:52e0:1e00:2::1203:1,Bunny CDN,https://api.bunny.net/system/edgeserverlist/ipv6
 2400:52e0:1e00:2::1328:1,Bunny CDN,https://api.bunny.net/system/edgeserverlist/ipv6
 2400:52e0:1e00:2::1329:1,Bunny CDN,https://api.bunny.net/system/edgeserverlist/ipv6
 2400:52e0:1e00:2::1330:1,Bunny CDN,https://api.bunny.net/system/edgeserverlist/ipv6
@@ -16236,6 +16405,7 @@ IP,Name,Sources
 2402:2b40::/32,Baidu,https://radb.net
 2402:2b40:7000::/36,Baidu,https://radb.net|https://stat.ripe.net
 2402:2b40:8000::/36,Baidu,https://radb.net|https://stat.ripe.net
+2402:2b40:a000::/36,Baidu,https://radb.net|https://stat.ripe.net
 2403:ed40::/32,Baidu,https://radb.net
 2403:f000:1:100:4096:597:1:100,PingdomBot,https://my.pingdom.com/probes/ipv6
 2404:f340:10:4000::/64,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
@@ -16280,7 +16450,10 @@ IP,Name,Sources
 240c:408d:2000::/36,Baidu,https://stat.ripe.net
 240c:409f::/46,Baidu,https://radb.net
 240c:409f:4::/46,Baidu,https://radb.net|https://stat.ripe.net
+240c:409f:4::/47,Baidu,https://stat.ripe.net
+240c:409f:6::/47,Baidu,https://stat.ripe.net
 240c:409f:1000::/47,Baidu,https://radb.net|https://stat.ripe.net
+240c:409f:1002::/47,Baidu,https://stat.ripe.net
 240c:409f:2000::/46,Baidu,https://radb.net
 240c:409f:3000::/46,Baidu,https://radb.net
 240c:409f:3004::/46,Baidu,https://radb.net
@@ -16775,6 +16948,7 @@ IP,Name,Sources
 2600:1900:0:38c::/64,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
 2600:1900:0:38d::/64,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
 2600:1900:0:38e::/64,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
+2600:1900:0:38f::/64,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
 2600:1900:0:390::/64,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
 2600:1900:0:391::/64,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
 2600:1900:0:392::/64,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
@@ -16806,14 +16980,17 @@ IP,Name,Sources
 2600:1900:0:3da::/64,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
 2600:1900:0:3db::/64,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
 2600:1900:0:3dc::/64,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
-2600:1900:0:3f0::/64,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
-2600:1900:0:3f1::/64,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
 2600:1900:0:3f2::/64,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
 2600:1900:0:410::/64,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
 2600:1900:0:411::/64,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
 2600:1900:0:412::/64,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
 2600:1900:0:430::/64,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
 2600:1900:0:431::/64,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
+2600:1900:0:440::/64,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
+2600:1900:0:441::/64,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
+2600:1900:0:442::/64,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
+2600:1900:0:443::/64,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
+2600:1900:0:444::/64,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
 2600:1f16:775:3a00:ac3:c5eb:7081:942e,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
 2600:1f16:775:3a00:37bf:6026:e54a:f03a,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
 2600:1f16:775:3a00:3f24:5bb0:95d7:5a6b,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
@@ -16840,7 +17017,6 @@ IP,Name,Sources
 2602:80d:1008::/48,Censys,https://radb.net|https://stat.ripe.net
 2602:80d:1009::/48,Censys,https://radb.net|https://stat.ripe.net
 2602:80d:100a::/48,Censys,https://radb.net|https://stat.ripe.net
-2602:fec3:201:8::1209:1,Bunny CDN,https://api.bunny.net/system/edgeserverlist/ipv6
 2602:ffe4:c06:40a5::2,Bunny CDN,https://api.bunny.net/system/edgeserverlist/ipv6
 2602:ffe4:c09:106::1154,Bunny CDN,https://api.bunny.net/system/edgeserverlist/ipv6
 2602:ffe4:c34:2093::ff,Bunny CDN,https://api.bunny.net/system/edgeserverlist/ipv6
@@ -16968,7 +17144,6 @@ IP,Name,Sources
 2a01:4f8:1c1c:a98a::1,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
 2a01:4f8:2190:29e3::/64,Pulsetic,https://api.pulsetic.com/ipv6-ranges.txt
 2a01:4f8:c010:7943::/64,RSS API,https://rssapi.net/ips.txt
-2a01:4f8:c012:856d::1,BetterStack,https://uptime.betterstack.com/ips.txt
 2a01:4f8:c012:c60e::1,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
 2a01:4f8:c013:c18::1,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
 2a01:4f8:c013:34c0::1,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
@@ -17006,7 +17181,6 @@ IP,Name,Sources
 2a01:4ff:f0:e516::1,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
 2a01:4ff:f0:e9cf::1,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
 2a01:4ff:f0:eccb::1,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
-2a01:4ff:f0:eec4::1,BetterStack,https://uptime.betterstack.com/ips.txt
 2a01:4ff:f0:efd1::1,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
 2a01:4ff:f0:fdc7::1,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
 2a01:4ff:f4:425::1,Pulsetic,https://api.pulsetic.com/ipv6-ranges.txt
@@ -17109,7 +17283,7 @@ IP,Name,Sources
 2a03:2880:f02e::/48,FacebookBot,https://radb.net
 2a03:2880:f02f::/48,FacebookBot,https://radb.net
 2a03:2880:f030::/48,FacebookBot,https://radb.net
-2a03:2880:f031::/48,FacebookBot,https://radb.net|https://stat.ripe.net
+2a03:2880:f031::/48,FacebookBot,https://radb.net
 2a03:2880:f032::/48,FacebookBot,https://radb.net|https://stat.ripe.net
 2a03:2880:f033::/48,FacebookBot,https://radb.net
 2a03:2880:f034::/48,FacebookBot,https://radb.net
@@ -17239,7 +17413,7 @@ IP,Name,Sources
 2a03:2880:f12e::/48,FacebookBot,https://radb.net
 2a03:2880:f12f::/48,FacebookBot,https://radb.net
 2a03:2880:f130::/48,FacebookBot,https://radb.net
-2a03:2880:f131::/48,FacebookBot,https://radb.net|https://stat.ripe.net
+2a03:2880:f131::/48,FacebookBot,https://radb.net
 2a03:2880:f132::/48,FacebookBot,https://radb.net|https://stat.ripe.net
 2a03:2880:f133::/48,FacebookBot,https://radb.net
 2a03:2880:f134::/48,FacebookBot,https://radb.net
@@ -17368,7 +17542,7 @@ IP,Name,Sources
 2a03:2880:f22e::/48,FacebookBot,https://radb.net
 2a03:2880:f22f::/48,FacebookBot,https://radb.net
 2a03:2880:f230::/48,FacebookBot,https://radb.net
-2a03:2880:f231::/48,FacebookBot,https://radb.net|https://stat.ripe.net
+2a03:2880:f231::/48,FacebookBot,https://radb.net
 2a03:2880:f232::/48,FacebookBot,https://radb.net|https://stat.ripe.net
 2a03:2880:f233::/48,FacebookBot,https://radb.net
 2a03:2880:f234::/48,FacebookBot,https://radb.net
@@ -17503,11 +17677,11 @@ IP,Name,Sources
 2a03:2880:f32c::/48,FacebookBot,https://radb.net
 2a03:2880:f32d::/48,FacebookBot,https://radb.net|https://stat.ripe.net
 2a03:2880:f32e::/48,FacebookBot,https://radb.net|https://stat.ripe.net
-2a03:2880:f32f::/48,FacebookBot,https://radb.net|https://stat.ripe.net
+2a03:2880:f32f::/48,FacebookBot,https://radb.net
 2a03:2880:f330::/48,FacebookBot,https://radb.net|https://stat.ripe.net
 2a03:2880:f331::/48,FacebookBot,https://radb.net|https://stat.ripe.net
 2a03:2880:f332::/48,FacebookBot,https://radb.net|https://stat.ripe.net
-2a03:2880:f333::/48,FacebookBot,https://radb.net
+2a03:2880:f333::/48,FacebookBot,https://radb.net|https://stat.ripe.net
 2a03:2880:f334::/48,FacebookBot,https://radb.net|https://stat.ripe.net
 2a03:2880:f335::/48,FacebookBot,https://radb.net|https://stat.ripe.net
 2a03:2880:f336::/48,FacebookBot,https://radb.net
@@ -17589,17 +17763,23 @@ IP,Name,Sources
 2a03:2880:f382::/48,FacebookBot,https://radb.net|https://stat.ripe.net
 2a03:2880:f383::/48,FacebookBot,https://radb.net|https://stat.ripe.net
 2a03:2880:f384::/48,FacebookBot,https://radb.net|https://stat.ripe.net
-2a03:2880:f385::/48,FacebookBot,https://radb.net|https://stat.ripe.net
+2a03:2880:f385::/48,FacebookBot,https://radb.net
 2a03:2880:f386::/48,FacebookBot,https://radb.net|https://stat.ripe.net
 2a03:2880:f387::/48,FacebookBot,https://radb.net
 2a03:2880:f388::/48,FacebookBot,https://stat.ripe.net
-2a03:2880:f389::/48,FacebookBot,https://radb.net|https://stat.ripe.net
+2a03:2880:f389::/48,FacebookBot,https://radb.net
 2a03:2880:f38a::/48,FacebookBot,https://radb.net|https://stat.ripe.net
-2a03:2880:f38b::/48,FacebookBot,https://radb.net
+2a03:2880:f38b::/48,FacebookBot,https://radb.net|https://stat.ripe.net
 2a03:2880:f38c::/48,FacebookBot,https://radb.net|https://stat.ripe.net
-2a03:2880:f38d::/48,FacebookBot,https://radb.net
+2a03:2880:f38d::/48,FacebookBot,https://radb.net|https://stat.ripe.net
 2a03:2880:f38e::/48,FacebookBot,https://radb.net|https://stat.ripe.net
-2a03:2880:f38f::/48,FacebookBot,https://radb.net
+2a03:2880:f38f::/48,FacebookBot,https://radb.net|https://stat.ripe.net
+2a03:2880:f390::/48,FacebookBot,https://radb.net
+2a03:2880:f391::/48,FacebookBot,https://radb.net
+2a03:2880:f392::/48,FacebookBot,https://radb.net|https://stat.ripe.net
+2a03:2880:f393::/48,FacebookBot,https://radb.net
+2a03:2880:f394::/48,FacebookBot,https://radb.net
+2a03:2880:f395::/48,FacebookBot,https://radb.net
 2a03:2880:f800::/48,FacebookBot,https://radb.net|https://stat.ripe.net
 2a03:2880:f801::/48,FacebookBot,https://radb.net
 2a03:2880:f802::/48,FacebookBot,https://radb.net|https://stat.ripe.net
@@ -17634,6 +17814,8 @@ IP,Name,Sources
 2a03:2880:f81f::/48,FacebookBot,https://radb.net
 2a03:2880:f820::/48,FacebookBot,https://radb.net
 2a03:2880:f821::/48,FacebookBot,https://radb.net
+2a03:2880:f822::/48,FacebookBot,https://radb.net
+2a03:2880:f823::/48,FacebookBot,https://radb.net
 2a03:2880:ff00::/47,FacebookBot,https://radb.net|https://stat.ripe.net
 2a03:2880:ff00::/48,FacebookBot,https://radb.net|https://stat.ripe.net
 2a03:2880:ff01::/48,FacebookBot,https://radb.net|https://stat.ripe.net
