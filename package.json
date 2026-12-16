@@ -25,26 +25,24 @@
     "update": "npm run pull && npm ci && pm2 restart knownbots"
   },
   "allowScripts": {
-    "@parcel/watcher@2.6.0": true,
-    "puppeteer@25.18.1": true,
-    "unrs-resolver@1.12.2": true
+    "puppeteer@26.2.0": true
   },
   "dependencies": {
-    "axios": "^1.21.1",
+    "axios": "^1.22.0",
     "cheerio": "^1.2.0",
-    "cron": "^4.4.1",
+    "cron": "^4.4.2",
     "csv-stringify": "^6.9.0",
     "ipaddr.js": "^2.5.0",
-    "puppeteer": "^25.18.1",
+    "puppeteer": "^26.2.0",
     "puppeteer-extra": "^3.3.6",
     "puppeteer-extra-plugin-stealth": "^2.11.2",
-    "simple-git": "^4.1.0"
+    "simple-git": "^4.3.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "csv-parse": "^7.0.3",
-    "eslint": "^10.15.0",
-    "globals": "^17.14.0"
+    "eslint": "^10.17.0",
+    "globals": "^17.15.0"
   },
   "engines": {
     "node": ">=26.0.0"
