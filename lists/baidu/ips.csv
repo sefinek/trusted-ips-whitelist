@@ -178,6 +178,9 @@ IP,Name,Sources
 120.49.196.0/22,Baidu,https://stat.ripe.net
 120.49.200.0/21,Baidu,https://radb.net
 120.49.208.0/21,Baidu,https://radb.net
+120.49.248.0/21,Baidu,https://stat.ripe.net
+120.49.248.0/22,Baidu,https://stat.ripe.net
+120.49.252.0/22,Baidu,https://stat.ripe.net
 122.248.48.0/20,Baidu,https://radb.net
 122.248.48.0/23,Baidu,https://radb.net
 122.248.50.0/23,Baidu,https://radb.net
@@ -612,6 +615,7 @@ IP,Name,Sources
 2402:2b40::/32,Baidu,https://radb.net
 2402:2b40:7000::/36,Baidu,https://radb.net|https://stat.ripe.net
 2402:2b40:8000::/36,Baidu,https://radb.net|https://stat.ripe.net
+2402:2b40:a000::/36,Baidu,https://radb.net|https://stat.ripe.net
 2403:ed40::/32,Baidu,https://radb.net
 240c:4000::/22,Baidu,https://radb.net|https://stat.ripe.net
 240c:4081::/32,Baidu,https://stat.ripe.net
@@ -622,7 +626,10 @@ IP,Name,Sources
 240c:408d:2000::/36,Baidu,https://stat.ripe.net
 240c:409f::/46,Baidu,https://radb.net
 240c:409f:4::/46,Baidu,https://radb.net|https://stat.ripe.net
+240c:409f:4::/47,Baidu,https://stat.ripe.net
+240c:409f:6::/47,Baidu,https://stat.ripe.net
 240c:409f:1000::/47,Baidu,https://radb.net|https://stat.ripe.net
+240c:409f:1002::/47,Baidu,https://stat.ripe.net
 240c:409f:2000::/46,Baidu,https://radb.net
 240c:409f:3000::/46,Baidu,https://radb.net
 240c:409f:3004::/46,Baidu,https://radb.net
