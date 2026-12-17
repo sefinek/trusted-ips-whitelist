@@ -17,6 +17,7 @@ IP,Name,Sources
 34.39.131.22,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 34.40.137.12,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 34.84.123.12,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
+34.91.238.70,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 34.92.96.4,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 34.94.159.140,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 34.101.194.174,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
@@ -29,7 +30,6 @@ IP,Name,Sources
 35.228.243.201,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 35.242.177.6,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 43.140.209.4,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
-43.143.124.33,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 43.200.31.191,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 43.204.105.75,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 43.210.49.103,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
