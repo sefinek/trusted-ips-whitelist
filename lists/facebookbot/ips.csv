@@ -223,6 +223,7 @@ IP,Name,Sources
 57.145.38.0/23,FacebookBot,https://radb.net
 57.145.40.0/23,FacebookBot,https://radb.net
 57.145.42.0/23,FacebookBot,https://radb.net
+57.145.44.0/23,FacebookBot,https://radb.net
 66.220.144.0/20,FacebookBot,https://radb.net|https://stat.ripe.net
 66.220.144.0/21,FacebookBot,https://radb.net|https://stat.ripe.net
 66.220.152.0/21,FacebookBot,https://radb.net|https://stat.ripe.net
@@ -1002,6 +1003,7 @@ IP,Name,Sources
 2a03:2880:f393::/48,FacebookBot,https://radb.net
 2a03:2880:f394::/48,FacebookBot,https://radb.net
 2a03:2880:f395::/48,FacebookBot,https://radb.net
+2a03:2880:f396::/48,FacebookBot,https://radb.net
 2a03:2880:f800::/48,FacebookBot,https://radb.net|https://stat.ripe.net
 2a03:2880:f801::/48,FacebookBot,https://radb.net
 2a03:2880:f802::/48,FacebookBot,https://radb.net|https://stat.ripe.net
