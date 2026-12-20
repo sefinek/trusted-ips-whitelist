@@ -3,6 +3,7 @@ IP,Name,Sources
 3.11.131.95,PingdomBot,https://my.pingdom.com/probes/ipv4
 3.12.251.153,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
 3.20.63.178,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
+3.24.30.165,PingdomBot,https://my.pingdom.com/probes/ipv4
 3.28.176.11,PingdomBot,https://my.pingdom.com/probes/ipv4
 3.66.99.59,PingdomBot,https://my.pingdom.com/probes/ipv4
 3.77.67.4,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
@@ -46,6 +47,7 @@ IP,Name,Sources
 13.232.220.164,PingdomBot,https://my.pingdom.com/probes/ipv4
 13.238.73.96,PingdomBot,https://my.pingdom.com/probes/ipv4
 13.238.127.47,PingdomBot,https://my.pingdom.com/probes/ipv4
+15.135.108.138,PingdomBot,https://my.pingdom.com/probes/ipv4
 15.157.158.165,PingdomBot,https://my.pingdom.com/probes/ipv4
 15.157.248.148,PingdomBot,https://my.pingdom.com/probes/ipv4
 18.116.205.62,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
@@ -56,6 +58,7 @@ IP,Name,Sources
 18.180.208.214,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
 18.192.166.72,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
 18.193.252.127,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
+18.203.209.203,PingdomBot,https://my.pingdom.com/probes/ipv4
 18.228.82.35,PingdomBot,https://my.pingdom.com/probes/ipv4
 18.230.158.101,PingdomBot,https://my.pingdom.com/probes/ipv4
 23.22.2.46,PingdomBot,https://my.pingdom.com/probes/ipv4
@@ -73,15 +76,20 @@ IP,Name,Sources
 31.14.32.4/32,Modat Scanner,https://scanner.modat.io/ipv4.txt
 31.14.32.6/31,Modat Scanner,https://scanner.modat.io/ipv4.txt
 31.14.32.8/32,Modat Scanner,https://scanner.modat.io/ipv4.txt
+32.190.39.124,PingdomBot,https://my.pingdom.com/probes/ipv4
+32.237.10.201,PingdomBot,https://my.pingdom.com/probes/ipv4
 34.198.201.66,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
+34.212.240.212,PingdomBot,https://my.pingdom.com/probes/ipv4
 35.75.240.83,PingdomBot,https://my.pingdom.com/probes/ipv4
 35.76.210.156,PingdomBot,https://my.pingdom.com/probes/ipv4
 35.79.242.196,PingdomBot,https://my.pingdom.com/probes/ipv4
 35.85.117.184,PingdomBot,https://my.pingdom.com/probes/ipv4
+35.168.245.79,PingdomBot,https://my.pingdom.com/probes/ipv4
 40.172.23.87,PingdomBot,https://my.pingdom.com/probes/ipv4
 43.225.198.122,PingdomBot,https://my.pingdom.com/probes/ipv4
 43.229.84.12,PingdomBot,https://my.pingdom.com/probes/ipv4
 44.194.39.17,PingdomBot,https://my.pingdom.com/probes/ipv4
+44.196.222.84,PingdomBot,https://my.pingdom.com/probes/ipv4
 44.226.213.159,PingdomBot,https://my.pingdom.com/probes/ipv4
 44.240.34.6,PingdomBot,https://my.pingdom.com/probes/ipv4
 45.32.66.130,Pulsetic,https://api.pulsetic.com/ip-ranges.txt
@@ -112,6 +120,7 @@ IP,Name,Sources
 52.5.245.15,PingdomBot,https://my.pingdom.com/probes/ipv4
 52.13.171.123,PingdomBot,https://my.pingdom.com/probes/ipv4
 52.15.147.27,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
+52.17.103.204,PingdomBot,https://my.pingdom.com/probes/ipv4
 52.21.31.140,PingdomBot,https://my.pingdom.com/probes/ipv4
 52.22.236.30,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
 52.24.42.103,PingdomBot,https://my.pingdom.com/probes/ipv4
@@ -145,6 +154,7 @@ IP,Name,Sources
 52.209.34.226,PingdomBot,https://my.pingdom.com/probes/ipv4
 52.209.186.226,PingdomBot,https://my.pingdom.com/probes/ipv4
 52.210.232.124,PingdomBot,https://my.pingdom.com/probes/ipv4
+52.214.90.148,PingdomBot,https://my.pingdom.com/probes/ipv4
 54.64.67.106,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
 54.65.106.94,PingdomBot,https://my.pingdom.com/probes/ipv4
 54.68.48.199,PingdomBot,https://my.pingdom.com/probes/ipv4
@@ -159,6 +169,7 @@ IP,Name,Sources
 54.94.238.198,PingdomBot,https://my.pingdom.com/probes/ipv4
 54.153.170.200,PingdomBot,https://my.pingdom.com/probes/ipv4
 54.167.223.174,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
+54.213.45.191,PingdomBot,https://my.pingdom.com/probes/ipv4
 54.249.170.27,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
 63.178.84.147,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
 64.176.218.54,Pulsetic,https://api.pulsetic.com/ip-ranges.txt
@@ -235,7 +246,9 @@ IP,Name,Sources
 85.217.140.18/31,Modat Scanner,https://scanner.modat.io/ipv4.txt
 85.217.140.20/32,Modat Scanner,https://scanner.modat.io/ipv4.txt
 85.217.140.22/31,Modat Scanner,https://scanner.modat.io/ipv4.txt
-85.217.140.24/29,Modat Scanner,https://scanner.modat.io/ipv4.txt
+85.217.140.24/31,Modat Scanner,https://scanner.modat.io/ipv4.txt
+85.217.140.26/32,Modat Scanner,https://scanner.modat.io/ipv4.txt
+85.217.140.28/30,Modat Scanner,https://scanner.modat.io/ipv4.txt
 85.217.140.32/28,Modat Scanner,https://scanner.modat.io/ipv4.txt
 85.217.140.48/30,Modat Scanner,https://scanner.modat.io/ipv4.txt
 85.217.140.52/31,Modat Scanner,https://scanner.modat.io/ipv4.txt
@@ -271,6 +284,7 @@ IP,Name,Sources
 94.102.49.193,Shodan,https://github.com/sefinek/trusted-ips-whitelist/blob/main/custom/shodan.txt
 94.247.174.83,PingdomBot,https://my.pingdom.com/probes/ipv4
 95.179.223.208,Pulsetic,https://api.pulsetic.com/ip-ranges.txt
+98.90.34.157,PingdomBot,https://my.pingdom.com/probes/ipv4
 103.47.211.210,PingdomBot,https://my.pingdom.com/probes/ipv4
 104.131.0.69,Shodan,https://github.com/sefinek/trusted-ips-whitelist/blob/main/custom/shodan.txt
 104.236.35.128,Shodan,https://github.com/sefinek/trusted-ips-whitelist/blob/main/custom/shodan.txt

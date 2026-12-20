@@ -11,6 +11,7 @@ IP,Name,Sources
 3.12.251.153,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
 3.18.12.63,Stripe,https://stripe.com/files/ips/ips_webhooks.txt
 3.20.63.178,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
+3.24.30.165,PingdomBot,https://my.pingdom.com/probes/ipv4
 3.28.176.11,PingdomBot,https://my.pingdom.com/probes/ipv4
 3.41.218.160/32,PerplexityBot,https://www.perplexity.ai/perplexitybot.json
 3.41.218.161/32,PerplexityBot,https://www.perplexity.ai/perplexitybot.json
@@ -263,6 +264,7 @@ IP,Name,Sources
 13.238.127.47,PingdomBot,https://my.pingdom.com/probes/ipv4
 13.246.114.251,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 15.135.19.33,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
+15.135.108.138,PingdomBot,https://my.pingdom.com/probes/ipv4
 15.157.158.165,PingdomBot,https://my.pingdom.com/probes/ipv4
 15.157.248.148,PingdomBot,https://my.pingdom.com/probes/ipv4
 15.161.14.98,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
@@ -1088,6 +1090,7 @@ IP,Name,Sources
 18.180.208.214,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
 18.192.166.72,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
 18.193.252.127,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
+18.203.209.203,PingdomBot,https://my.pingdom.com/probes/ipv4
 18.210.92.235/32,PerplexityBot,https://www.perplexity.ai/perplexitybot.json
 18.211.135.69,Stripe,https://stripe.com/files/ips/ips_webhooks.txt
 18.228.82.35,PingdomBot,https://my.pingdom.com/probes/ipv4
@@ -1488,6 +1491,8 @@ IP,Name,Sources
 31.14.32.4/32,Modat Scanner,https://scanner.modat.io/ipv4.txt
 31.14.32.6/31,Modat Scanner,https://scanner.modat.io/ipv4.txt
 31.14.32.8/32,Modat Scanner,https://scanner.modat.io/ipv4.txt
+32.190.39.124,PingdomBot,https://my.pingdom.com/probes/ipv4
+32.237.10.201,PingdomBot,https://my.pingdom.com/probes/ipv4
 34.21.9.50,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 34.22.85.0/27,GoogleBot,https://developers.google.com/static/crawling/ipranges/common-crawlers.json
 34.39.131.22,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
@@ -1507,6 +1512,7 @@ IP,Name,Sources
 34.88.194.0/28,GoogleBot,https://developers.google.com/static/crawling/ipranges/common-crawlers.json
 34.89.10.80/28,GoogleBot,https://developers.google.com/static/crawling/ipranges/common-crawlers.json
 34.89.198.80/28,GoogleBot,https://developers.google.com/static/crawling/ipranges/common-crawlers.json
+34.91.238.70,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 34.92.96.4,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 34.94.159.140,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 34.96.162.48/28,GoogleBot,https://developers.google.com/static/crawling/ipranges/common-crawlers.json
@@ -1813,6 +1819,7 @@ IP,Name,Sources
 34.198.201.66,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
 34.202.99.168,Square,https://github.com/sefinek/trusted-ips-whitelist/blob/main/custom/square.txt
 34.212.5.7/32,Paddle,https://api.paddle.com/ips
+34.212.240.212,PingdomBot,https://my.pingdom.com/probes/ipv4
 34.232.58.13/32,Paddle,https://api.paddle.com/ips
 34.237.3.244/32,Paddle,https://api.paddle.com/ips
 34.240.49.81,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
@@ -1823,6 +1830,7 @@ IP,Name,Sources
 35.154.171.200,Stripe,https://stripe.com/files/ips/ips_webhooks.txt
 35.155.119.135/32,Paddle,https://api.paddle.com/ips
 35.157.207.129,Stripe,https://stripe.com/files/ips/ips_webhooks.txt
+35.168.245.79,PingdomBot,https://my.pingdom.com/probes/ipv4
 35.187.128.0/27,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
 35.187.128.32/27,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
 35.187.128.64/27,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
@@ -2116,6 +2124,7 @@ IP,Name,Sources
 43.225.198.122,PingdomBot,https://my.pingdom.com/probes/ipv4
 43.229.84.12,PingdomBot,https://my.pingdom.com/probes/ipv4
 44.194.39.17,PingdomBot,https://my.pingdom.com/probes/ipv4
+44.196.222.84,PingdomBot,https://my.pingdom.com/probes/ipv4
 44.208.221.197/32,Perplexity User,https://www.perplexity.ai/perplexity-user.json
 44.226.213.159,PingdomBot,https://my.pingdom.com/probes/ipv4
 44.226.236.210/32,Paddle,https://sandbox-api.paddle.com/ips
@@ -4918,6 +4927,7 @@ IP,Name,Sources
 52.13.171.123,PingdomBot,https://my.pingdom.com/probes/ipv4
 52.15.147.27,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
 52.15.183.38,Stripe,https://stripe.com/files/ips/ips_webhooks.txt
+52.17.103.204,PingdomBot,https://my.pingdom.com/probes/ipv4
 52.21.31.140,PingdomBot,https://my.pingdom.com/probes/ipv4
 52.22.236.30,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
 52.24.42.103,PingdomBot,https://my.pingdom.com/probes/ipv4
@@ -5041,6 +5051,7 @@ IP,Name,Sources
 52.209.34.226,PingdomBot,https://my.pingdom.com/probes/ipv4
 52.209.186.226,PingdomBot,https://my.pingdom.com/probes/ipv4
 52.210.232.124,PingdomBot,https://my.pingdom.com/probes/ipv4
+52.214.90.148,PingdomBot,https://my.pingdom.com/probes/ipv4
 52.220.74.123,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 52.224.16.221/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 52.224.16.229/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
@@ -7443,6 +7454,7 @@ IP,Name,Sources
 54.187.205.235,Stripe,https://stripe.com/files/ips/ips_webhooks.txt
 54.187.216.72,Stripe,https://stripe.com/files/ips/ips_webhooks.txt
 54.212.177.79,Square Sandbox,https://github.com/sefinek/trusted-ips-whitelist/blob/main/custom/square.txt
+54.213.45.191,PingdomBot,https://my.pingdom.com/probes/ipv4
 54.234.237.108/32,Paddle,https://sandbox-api.paddle.com/ips
 54.245.1.154,Square,https://github.com/sefinek/trusted-ips-whitelist/blob/main/custom/square.txt
 54.249.170.27,UptimeRobot,https://uptimerobot.com/inc/files/ips/IPv4andIPv6.txt
@@ -8338,7 +8350,9 @@ IP,Name,Sources
 85.217.140.18/31,Modat Scanner,https://scanner.modat.io/ipv4.txt
 85.217.140.20/32,Modat Scanner,https://scanner.modat.io/ipv4.txt
 85.217.140.22/31,Modat Scanner,https://scanner.modat.io/ipv4.txt
-85.217.140.24/29,Modat Scanner,https://scanner.modat.io/ipv4.txt
+85.217.140.24/31,Modat Scanner,https://scanner.modat.io/ipv4.txt
+85.217.140.26/32,Modat Scanner,https://scanner.modat.io/ipv4.txt
+85.217.140.28/30,Modat Scanner,https://scanner.modat.io/ipv4.txt
 85.217.140.32/28,Modat Scanner,https://scanner.modat.io/ipv4.txt
 85.217.140.48/30,Modat Scanner,https://scanner.modat.io/ipv4.txt
 85.217.140.52/31,Modat Scanner,https://scanner.modat.io/ipv4.txt
@@ -8533,6 +8547,7 @@ IP,Name,Sources
 95.108.128.0/17,YandexBot,https://yandex.com/ips
 95.179.223.208,Pulsetic,https://api.pulsetic.com/ip-ranges.txt
 98.70.219.37/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
+98.90.34.157,PingdomBot,https://my.pingdom.com/probes/ipv4
 100.20.172.113/32,Paddle,https://sandbox-api.paddle.com/ips
 101.247.0.0/17,Baidu,https://radb.net
 102.67.138.155,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
@@ -8832,6 +8847,7 @@ IP,Name,Sources
 109.248.43.236,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 109.248.43.240,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 109.248.43.241,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
+110.40.192.107,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 114.110.64.0/23,Baidu,https://radb.net
 114.110.66.0/23,Baidu,https://radb.net
 114.110.68.0/23,Baidu,https://radb.net
@@ -8928,6 +8944,7 @@ IP,Name,Sources
 122.248.54.0/23,Baidu,https://radb.net
 122.248.56.0/23,Baidu,https://radb.net
 122.248.58.0/23,Baidu,https://radb.net
+124.220.222.251,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 128.1.35.170,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 128.1.52.179,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 128.85.198.32/28,ChatGPT User,https://openai.com/chatgpt-user.json

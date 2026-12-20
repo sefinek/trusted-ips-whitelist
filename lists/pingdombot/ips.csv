@@ -1,6 +1,7 @@
 IP,Name,Sources
 3.10.222.182,PingdomBot,https://my.pingdom.com/probes/ipv4
 3.11.131.95,PingdomBot,https://my.pingdom.com/probes/ipv4
+3.24.30.165,PingdomBot,https://my.pingdom.com/probes/ipv4
 3.28.176.11,PingdomBot,https://my.pingdom.com/probes/ipv4
 3.66.99.59,PingdomBot,https://my.pingdom.com/probes/ipv4
 3.120.200.34,PingdomBot,https://my.pingdom.com/probes/ipv4
@@ -16,12 +17,14 @@ IP,Name,Sources
 13.232.220.164,PingdomBot,https://my.pingdom.com/probes/ipv4
 13.238.73.96,PingdomBot,https://my.pingdom.com/probes/ipv4
 13.238.127.47,PingdomBot,https://my.pingdom.com/probes/ipv4
+15.135.108.138,PingdomBot,https://my.pingdom.com/probes/ipv4
 15.157.158.165,PingdomBot,https://my.pingdom.com/probes/ipv4
 15.157.248.148,PingdomBot,https://my.pingdom.com/probes/ipv4
 18.133.153.87,PingdomBot,https://my.pingdom.com/probes/ipv4
 18.159.29.185,PingdomBot,https://my.pingdom.com/probes/ipv4
 18.169.231.220,PingdomBot,https://my.pingdom.com/probes/ipv4
 18.176.175.170,PingdomBot,https://my.pingdom.com/probes/ipv4
+18.203.209.203,PingdomBot,https://my.pingdom.com/probes/ipv4
 18.228.82.35,PingdomBot,https://my.pingdom.com/probes/ipv4
 18.230.158.101,PingdomBot,https://my.pingdom.com/probes/ipv4
 23.22.2.46,PingdomBot,https://my.pingdom.com/probes/ipv4
@@ -30,14 +33,19 @@ IP,Name,Sources
 23.106.37.99,PingdomBot,https://my.pingdom.com/probes/ipv4
 23.111.152.74,PingdomBot,https://my.pingdom.com/probes/ipv4
 23.111.159.174,PingdomBot,https://my.pingdom.com/probes/ipv4
+32.190.39.124,PingdomBot,https://my.pingdom.com/probes/ipv4
+32.237.10.201,PingdomBot,https://my.pingdom.com/probes/ipv4
+34.212.240.212,PingdomBot,https://my.pingdom.com/probes/ipv4
 35.75.240.83,PingdomBot,https://my.pingdom.com/probes/ipv4
 35.76.210.156,PingdomBot,https://my.pingdom.com/probes/ipv4
 35.79.242.196,PingdomBot,https://my.pingdom.com/probes/ipv4
 35.85.117.184,PingdomBot,https://my.pingdom.com/probes/ipv4
+35.168.245.79,PingdomBot,https://my.pingdom.com/probes/ipv4
 40.172.23.87,PingdomBot,https://my.pingdom.com/probes/ipv4
 43.225.198.122,PingdomBot,https://my.pingdom.com/probes/ipv4
 43.229.84.12,PingdomBot,https://my.pingdom.com/probes/ipv4
 44.194.39.17,PingdomBot,https://my.pingdom.com/probes/ipv4
+44.196.222.84,PingdomBot,https://my.pingdom.com/probes/ipv4
 44.226.213.159,PingdomBot,https://my.pingdom.com/probes/ipv4
 44.240.34.6,PingdomBot,https://my.pingdom.com/probes/ipv4
 46.20.45.18,PingdomBot,https://my.pingdom.com/probes/ipv4
@@ -50,6 +58,7 @@ IP,Name,Sources
 52.0.204.16,PingdomBot,https://my.pingdom.com/probes/ipv4
 52.5.245.15,PingdomBot,https://my.pingdom.com/probes/ipv4
 52.13.171.123,PingdomBot,https://my.pingdom.com/probes/ipv4
+52.17.103.204,PingdomBot,https://my.pingdom.com/probes/ipv4
 52.21.31.140,PingdomBot,https://my.pingdom.com/probes/ipv4
 52.24.42.103,PingdomBot,https://my.pingdom.com/probes/ipv4
 52.34.250.64,PingdomBot,https://my.pingdom.com/probes/ipv4
@@ -79,6 +88,7 @@ IP,Name,Sources
 52.209.34.226,PingdomBot,https://my.pingdom.com/probes/ipv4
 52.209.186.226,PingdomBot,https://my.pingdom.com/probes/ipv4
 52.210.232.124,PingdomBot,https://my.pingdom.com/probes/ipv4
+52.214.90.148,PingdomBot,https://my.pingdom.com/probes/ipv4
 54.65.106.94,PingdomBot,https://my.pingdom.com/probes/ipv4
 54.68.48.199,PingdomBot,https://my.pingdom.com/probes/ipv4
 54.70.202.58,PingdomBot,https://my.pingdom.com/probes/ipv4
@@ -89,6 +99,7 @@ IP,Name,Sources
 54.94.206.111,PingdomBot,https://my.pingdom.com/probes/ipv4
 54.94.238.198,PingdomBot,https://my.pingdom.com/probes/ipv4
 54.153.170.200,PingdomBot,https://my.pingdom.com/probes/ipv4
+54.213.45.191,PingdomBot,https://my.pingdom.com/probes/ipv4
 64.237.49.203,PingdomBot,https://my.pingdom.com/probes/ipv4
 64.237.55.3,PingdomBot,https://my.pingdom.com/probes/ipv4
 66.165.229.130,PingdomBot,https://my.pingdom.com/probes/ipv4
@@ -107,6 +118,7 @@ IP,Name,Sources
 94.75.211.73,PingdomBot,https://my.pingdom.com/probes/ipv4
 94.75.211.74,PingdomBot,https://my.pingdom.com/probes/ipv4
 94.247.174.83,PingdomBot,https://my.pingdom.com/probes/ipv4
+98.90.34.157,PingdomBot,https://my.pingdom.com/probes/ipv4
 103.47.211.210,PingdomBot,https://my.pingdom.com/probes/ipv4
 108.181.70.3,PingdomBot,https://my.pingdom.com/probes/ipv4
 141.125.89.147,PingdomBot,https://my.pingdom.com/probes/ipv4
