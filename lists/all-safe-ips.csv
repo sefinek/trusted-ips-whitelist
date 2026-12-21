@@ -1488,8 +1488,7 @@ IP,Name,Sources
 31.13.94.0/24,FacebookBot,https://radb.net
 31.13.95.0/24,FacebookBot,https://radb.net
 31.13.96.0/19,FacebookBot,https://radb.net|https://stat.ripe.net
-31.14.32.4/32,Modat Scanner,https://scanner.modat.io/ipv4.txt
-31.14.32.6/31,Modat Scanner,https://scanner.modat.io/ipv4.txt
+31.14.32.4/30,Modat Scanner,https://scanner.modat.io/ipv4.txt
 31.14.32.8/32,Modat Scanner,https://scanner.modat.io/ipv4.txt
 32.190.39.124,PingdomBot,https://my.pingdom.com/probes/ipv4
 32.237.10.201,PingdomBot,https://my.pingdom.com/probes/ipv4
@@ -8939,6 +8938,7 @@ IP,Name,Sources
 122.248.54.0/23,Baidu,https://radb.net
 122.248.56.0/23,Baidu,https://radb.net
 122.248.58.0/23,Baidu,https://radb.net
+124.220.222.251,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 128.1.35.170,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 128.1.52.179,Bunny CDN,https://api.bunny.net/system/edgeserverlist/plain
 128.85.198.32/28,ChatGPT User,https://openai.com/chatgpt-user.json
@@ -12885,8 +12885,8 @@ IP,Name,Sources
 194.181.225.0/24,NASK PL,https://radb.net
 194.181.226.0/24,NASK PL,https://radb.net
 194.181.227.0/24,NASK PL,https://radb.net
-194.181.228.0/24,NASK PL,https://radb.net
-194.181.229.0/24,NASK PL,https://radb.net
+194.181.228.0/24,NASK PL,https://radb.net|https://stat.ripe.net
+194.181.229.0/24,NASK PL,https://radb.net|https://stat.ripe.net
 194.181.232.0/24,NASK PL,https://radb.net
 194.181.233.0/24,NASK PL,https://radb.net
 194.181.234.0/24,NASK PL,https://radb.net
