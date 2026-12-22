@@ -1077,7 +1077,6 @@ IP,Name,Sources
 20.207.117.66/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.212.90.107/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.212.139.34/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
-20.216.56.115,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 20.216.200.223/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.219.43.246/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
 20.219.45.67/32,DuckDuckBot,https://duckduckgo.com/duckduckbot.json
@@ -1174,6 +1173,7 @@ IP,Name,Sources
 34.88.194.0/28,GoogleBot,https://developers.google.com/static/crawling/ipranges/common-crawlers.json
 34.89.10.80/28,GoogleBot,https://developers.google.com/static/crawling/ipranges/common-crawlers.json
 34.89.198.80/28,GoogleBot,https://developers.google.com/static/crawling/ipranges/common-crawlers.json
+34.91.238.70,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 34.92.96.4,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 34.94.159.140,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 34.96.162.48/28,GoogleBot,https://developers.google.com/static/crawling/ipranges/common-crawlers.json
