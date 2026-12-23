@@ -89,13 +89,14 @@ if (isDevelopment) {
 			process.exit(1);
 		});
 } else {
-	new CronJob('0 */6 * * *', async () => {
-		try {
-			await generateLists();
-		} catch (err) {
-			logger.err(`Cron job failed: ${err.message}`);
-		}
-	}, null, true, 'utc');
+	CronJob.from({
+		cronTime: '0 */6 * * *',
+		onTick: generateLists,
+		start: true,
+		timeZone: 'UTC',
+		waitForCompletion: true,
+		errorHandler: err => logger.err(`Cron job failed: ${err.message}`),
+	});
 
 	logger.info('Production mode: Cron job scheduled for every 6 hours');
 
