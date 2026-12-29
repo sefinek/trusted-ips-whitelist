@@ -1513,6 +1513,7 @@ IP,Name,Sources
 34.89.10.80/28,GoogleBot,https://developers.google.com/static/crawling/ipranges/common-crawlers.json
 34.89.198.80/28,GoogleBot,https://developers.google.com/static/crawling/ipranges/common-crawlers.json
 34.92.96.4,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
+34.94.159.140,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 34.96.162.48/28,GoogleBot,https://developers.google.com/static/crawling/ipranges/common-crawlers.json
 34.98.136.0/27,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
 34.98.136.32/27,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
@@ -1578,6 +1579,7 @@ IP,Name,Sources
 34.101.6.224/27,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
 34.101.50.144/28,GoogleBot,https://developers.google.com/static/crawling/ipranges/common-crawlers.json
 34.101.194.174,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
+34.106.208.213,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 34.116.16.0/27,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
 34.116.16.32/27,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
 34.116.16.64/27,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
@@ -2113,6 +2115,7 @@ IP,Name,Sources
 42.199.0.0/16,Baidu,https://radb.net
 42.199.240.0/22,Baidu,https://stat.ripe.net
 43.140.209.4,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
+43.143.124.33,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 43.200.31.191,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 43.204.105.75,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 43.210.49.103,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
@@ -7611,7 +7614,7 @@ IP,Name,Sources
 57.144.228.0/23,FacebookBot,https://radb.net
 57.144.230.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
 57.144.232.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
-57.144.234.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
+57.144.234.0/23,FacebookBot,https://radb.net
 57.144.236.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
 57.144.238.0/23,FacebookBot,https://radb.net|https://stat.ripe.net
 57.144.240.0/23,FacebookBot,https://radb.net
