@@ -1514,6 +1514,7 @@ IP,Name,Sources
 34.89.198.80/28,GoogleBot,https://developers.google.com/static/crawling/ipranges/common-crawlers.json
 34.91.238.70,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 34.92.96.4,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
+34.94.159.140,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 34.96.162.48/28,GoogleBot,https://developers.google.com/static/crawling/ipranges/common-crawlers.json
 34.98.136.0/27,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
 34.98.136.32/27,Google User-Triggered Fetchers,https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json
@@ -2115,7 +2116,6 @@ IP,Name,Sources
 42.199.0.0/16,Baidu,https://radb.net
 42.199.240.0/22,Baidu,https://stat.ripe.net
 43.140.209.4,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
-43.143.124.33,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 43.200.31.191,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 43.204.105.75,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
 43.210.49.103,WebPageTest Bot,https://www.webpagetest.org/addresses.php?f=json
@@ -17417,7 +17417,7 @@ IP,Name,Sources
 2a03:2880:f123::/48,FacebookBot,https://radb.net|https://stat.ripe.net
 2a03:2880:f124::/48,FacebookBot,https://radb.net
 2a03:2880:f127::/48,FacebookBot,https://radb.net
-2a03:2880:f128::/48,FacebookBot,https://radb.net|https://stat.ripe.net
+2a03:2880:f128::/48,FacebookBot,https://radb.net
 2a03:2880:f129::/48,FacebookBot,https://radb.net
 2a03:2880:f12a::/48,FacebookBot,https://radb.net
 2a03:2880:f12b::/48,FacebookBot,https://radb.net
@@ -17546,7 +17546,7 @@ IP,Name,Sources
 2a03:2880:f223::/48,FacebookBot,https://radb.net|https://stat.ripe.net
 2a03:2880:f224::/48,FacebookBot,https://radb.net
 2a03:2880:f227::/48,FacebookBot,https://radb.net
-2a03:2880:f228::/48,FacebookBot,https://radb.net|https://stat.ripe.net
+2a03:2880:f228::/48,FacebookBot,https://radb.net
 2a03:2880:f229::/48,FacebookBot,https://radb.net
 2a03:2880:f22a::/48,FacebookBot,https://radb.net
 2a03:2880:f22b::/48,FacebookBot,https://radb.net

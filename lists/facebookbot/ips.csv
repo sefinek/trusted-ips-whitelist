@@ -628,7 +628,7 @@ IP,Name,Sources
 2a03:2880:f123::/48,FacebookBot,https://radb.net|https://stat.ripe.net
 2a03:2880:f124::/48,FacebookBot,https://radb.net
 2a03:2880:f127::/48,FacebookBot,https://radb.net
-2a03:2880:f128::/48,FacebookBot,https://radb.net|https://stat.ripe.net
+2a03:2880:f128::/48,FacebookBot,https://radb.net
 2a03:2880:f129::/48,FacebookBot,https://radb.net
 2a03:2880:f12a::/48,FacebookBot,https://radb.net
 2a03:2880:f12b::/48,FacebookBot,https://radb.net
@@ -757,7 +757,7 @@ IP,Name,Sources
 2a03:2880:f223::/48,FacebookBot,https://radb.net|https://stat.ripe.net
 2a03:2880:f224::/48,FacebookBot,https://radb.net
 2a03:2880:f227::/48,FacebookBot,https://radb.net
-2a03:2880:f228::/48,FacebookBot,https://radb.net|https://stat.ripe.net
+2a03:2880:f228::/48,FacebookBot,https://radb.net
 2a03:2880:f229::/48,FacebookBot,https://radb.net
 2a03:2880:f22a::/48,FacebookBot,https://radb.net
 2a03:2880:f22b::/48,FacebookBot,https://radb.net
